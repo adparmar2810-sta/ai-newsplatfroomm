@@ -1,0 +1,9602 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "ORG",
+      "count": 4,
+      "id": "SC"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "CBI"
+    },
+    {
+      "label": "ORG",
+      "count": 3,
+      "id": "ED"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Reliance Group"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the Supreme Court"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Surya Kant"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Lindsay Graham's"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Russia"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Israel"
+    },
+    {
+      "label": "GPE",
+      "count": 9,
+      "id": "Iran"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Lindsey Graham\u2019s"
+    },
+    {
+      "label": "NORP",
+      "count": 1,
+      "id": "Fans"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Maxx Crosby"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "NFL"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "INTUC"
+    },
+    {
+      "label": "GPE",
+      "count": 7,
+      "id": "US"
+    },
+    {
+      "label": "PERSON",
+      "count": 4,
+      "id": "Hormuz"
+    },
+    {
+      "label": "PERSON",
+      "count": 2,
+      "id": "Donald Trump"
+    },
+    {
+      "label": "GPE",
+      "count": 13,
+      "id": "India"
+    },
+    {
+      "label": "GPE",
+      "count": 9,
+      "id": "England"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Kasibugga"
+    },
+    {
+      "label": "ORG",
+      "count": 2,
+      "id": "Naidu"
+    },
+    {
+      "label": "ORG",
+      "count": 2,
+      "id": "Polavaram"
+    },
+    {
+      "label": "ORG",
+      "count": 5,
+      "id": "Andhra Pradesh"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Crypt"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Nata\u0161a \u0160arki\u0107"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Newsweek the &quot;remarkable"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Kondepi"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Dola Sree Bala Veeranjaneya Swamy"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "BC"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Singarayakonda"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the BC Welfare"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Muhammad Ali"
+    },
+    {
+      "label": "PERSON",
+      "count": 2,
+      "id": "Ali"
+    },
+    {
+      "label": "ORG",
+      "count": 4,
+      "id": "Trump"
+    },
+    {
+      "label": "GPE",
+      "count": 3,
+      "id": "U.S."
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Strait of"
+    },
+    {
+      "label": "NORP",
+      "count": 1,
+      "id": "Iranian"
+    },
+    {
+      "label": "LOC",
+      "count": 1,
+      "id": "the Strait and America"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Vriddhachalam"
+    },
+    {
+      "label": "LOC",
+      "count": 1,
+      "id": "Nagaland IED"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Sukhovi"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Dimapur"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Bhubaneswar"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Cop"
+    },
+    {
+      "label": "ORG",
+      "count": 10,
+      "id": "BJP"
+    },
+    {
+      "label": "PERSON",
+      "count": 4,
+      "id": "Narottam Mishra"
+    },
+    {
+      "label": "GPE",
+      "count": 6,
+      "id": "Datia"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Mishra"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Shivraj Chouhan"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Prince William"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Harry"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "King Charles"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Newsweek"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "East Bengaluru\u2019s"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "KTR"
+    },
+    {
+      "label": "GPE",
+      "count": 4,
+      "id": "Telangana"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Karimnagar"
+    },
+    {
+      "label": "GPE",
+      "count": 12,
+      "id": "Karnataka"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Lindsey Graham"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Ukraine&#039;s"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Kyiv"
+    },
+    {
+      "label": "LOC",
+      "count": 1,
+      "id": "the South Carolina"
+    },
+    {
+      "label": "NORP",
+      "count": 2,
+      "id": "Islamic"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Suffolk"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Suffolk.</p"
+    },
+    {
+      "label": "GPE",
+      "count": 12,
+      "id": "Kerala"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "PSC"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "State Planning Board"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Kunnamkulam"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Iraq"
+    },
+    {
+      "label": "NORP",
+      "count": 2,
+      "id": "Iraqi"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "PM Ali al-Zaidi"
+    },
+    {
+      "label": "NORP",
+      "count": 1,
+      "id": "pro-Iran"
+    },
+    {
+      "label": "LOC",
+      "count": 1,
+      "id": "Earth"
+    },
+    {
+      "label": "PERSON",
+      "count": 3,
+      "id": "D.K. Shivakumar"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Karnataka\u2019s"
+    },
+    {
+      "label": "PERSON",
+      "count": 2,
+      "id": "Tamil Nadu"
+    },
+    {
+      "label": "LOC",
+      "count": 1,
+      "id": "Ernakulam Range"
+    },
+    {
+      "label": "GPE",
+      "count": 5,
+      "id": "Tahir Hussain"
+    },
+    {
+      "label": "GPE",
+      "count": 4,
+      "id": "IB"
+    },
+    {
+      "label": "NORP",
+      "count": 2,
+      "id": "Sharma"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Aam Aadmi Party"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Nishad Moidu"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Scouts"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Guides"
+    },
+    {
+      "label": "GPE",
+      "count": 4,
+      "id": "Nagaland"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the Christian Institute of Health Sciences"
+    },
+    {
+      "label": "PERSON",
+      "count": 3,
+      "id": "Ladakh"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Nubra"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Changthang"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Zanskar"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Sneako Drama Explained"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Streamer Faces Backlash"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "the Islamic Republic of New York-istan"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Islam"
+    },
+    {
+      "label": "EVENT",
+      "count": 1,
+      "id": "World Cup"
+    },
+    {
+      "label": "GPE",
+      "count": 2,
+      "id": "France"
+    },
+    {
+      "label": "GPE",
+      "count": 2,
+      "id": "Spain"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Kylian Mbappe"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Lamine Yamal"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "AEE"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "APTransco"
+    },
+    {
+      "label": "GPE",
+      "count": 3,
+      "id": "Jagan"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Bhimavaram"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Cotton Barrage"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Godavari"
+    },
+    {
+      "label": "PERSON",
+      "count": 2,
+      "id": "MLA"
+    },
+    {
+      "label": "PERSON",
+      "count": 4,
+      "id": "YSRCP"
+    },
+    {
+      "label": "NORP",
+      "count": 2,
+      "id": "Srikakulam"
+    },
+    {
+      "label": "GPE",
+      "count": 4,
+      "id": "Vijayawada"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Amaravati Championship-2026"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Thamballapalle"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Janardhan Reddy"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "State BJP"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Aadhaar"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Statewide"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Guntur Municipal Corporation"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Buchireddypalem"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Jagannath Swamy"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Rathayatra"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Srisailam"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Shakambari Utsavam"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Akkamahadevi Alankara Mandapam"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Shakambari"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Goddess"
+    },
+    {
+      "label": "GPE",
+      "count": 2,
+      "id": "AI"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "ALC"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Telangana Cyber Security Bureau"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Railway Board"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "SCR"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Woman Sarpanch"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Nirmal"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "BRS"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "R&B"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Komatireddy"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Makthal Assembly"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Gadwal"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Odisha"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Devadula"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Bonalu"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Ponnam Prabhakar"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Tummala Nageswara Rao"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Mulugu"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Seethakka"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "The Supreme Court\u2019s"
+    },
+    {
+      "label": "NORP",
+      "count": 2,
+      "id": "Hindu"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Nalme Nachiyar"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the State Government"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the Karnataka Legislative Assembly"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the Transgender Persons (Protection of Rights"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the Central Government"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "H.D. Revanna\u2019s"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "High Court"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Apex"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the High Court\u2019s"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Bench"
+    },
+    {
+      "label": "GPE",
+      "count": 3,
+      "id": "Bengaluru"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "H.D. Revanna"
+    },
+    {
+      "label": "PERSON",
+      "count": 3,
+      "id": "Revanna"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Court"
+    },
+    {
+      "label": "PERSON",
+      "count": 2,
+      "id": "Prajwal Revanna"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "KPSC"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Karnataka High Court"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Germany"
+    },
+    {
+      "label": "ORG",
+      "count": 2,
+      "id": "TTD"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Shivakumar\u2019s \u2018Tirumala Nitya Harathi"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Karnataka VIPs"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "G. Bhanuprakash Reddy"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the Karnataka CM\u2019s"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Bengaluru Traffic Police"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Priyank Kharge"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Central Zoo Authority"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "strech"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the City Municipal Council\u2019s"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Don Basco School"
+    },
+    {
+      "label": "GPE",
+      "count": 2,
+      "id": "Yadgir"
+    },
+    {
+      "label": "ORG",
+      "count": 5,
+      "id": "Congress"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Dasara"
+    },
+    {
+      "label": "LOC",
+      "count": 1,
+      "id": "Tulunadu"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "HDMC"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Mysuru Industries Association"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "An Export Facilitation Centre"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the Seshadripuram Institution"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the Street Vendors ("
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Protection of Livelihood and Regulation of Street Vending"
+    },
+    {
+      "label": "PERSON",
+      "count": 2,
+      "id": "Kozhikode"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "K. Muraleedharan"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Dewaswom Minister"
+    },
+    {
+      "label": "GPE",
+      "count": 2,
+      "id": "Malayali"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Travel Essentia"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Koyilandy Government Taluk Hospital"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Youth Congress"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Joseph"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Aranmula"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "KGS Group"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Abraham Kalamannil"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "CorroHealth Infotech Private Limited"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Wayanad"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "National Tourism Summit"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "District Industries Centres"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "SBRAP"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "State Business Reform Action Plan"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Chain"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "COVID-19"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Finance"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Kerala Social Security Mission"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Mohammed Asheel"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "KSSM"
+    },
+    {
+      "label": "ORG",
+      "count": 2,
+      "id": "NSS"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Rajeev Chandrasekhar"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "C.P. Radhakrishnan"
+    },
+    {
+      "label": "GPE",
+      "count": 2,
+      "id": "Nilgiris"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Ishari K. Ganesh"
+    },
+    {
+      "label": "ORG",
+      "count": 2,
+      "id": "Madras High Court"
+    },
+    {
+      "label": "ORG",
+      "count": 2,
+      "id": "TVK"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Layola Mani"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Tamil Nadu Textbook Corporation"
+    },
+    {
+      "label": "ORG",
+      "count": 3,
+      "id": "DMK"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Dindigul I. Leoni"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Tamil Nadu Government"
+    },
+    {
+      "label": "ORG",
+      "count": 2,
+      "id": "DVAC"
+    },
+    {
+      "label": "PERSON",
+      "count": 2,
+      "id": "A. Arun"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Mageshwari"
+    },
+    {
+      "label": "LOC",
+      "count": 2,
+      "id": "the Strait of Hormuz"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Wales"
+    },
+    {
+      "label": "LOC",
+      "count": 1,
+      "id": "Europe"
+    },
+    {
+      "label": "GPE",
+      "count": 4,
+      "id": "Japan"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Defence Policy Dialogue"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Tokyo"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Defence Ministry"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "London"
+    },
+    {
+      "label": "NORP",
+      "count": 3,
+      "id": "Jewish"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Manchester"
+    },
+    {
+      "label": "GPE",
+      "count": 2,
+      "id": "U.K."
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Yom Kippur"
+    },
+    {
+      "label": "ORG",
+      "count": 2,
+      "id": "Revolutionary Guard"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the Islamic Movement of the Companions of the Right"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "IMCR"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Harakat Ashab al-Yamin al-Islamia"
+    },
+    {
+      "label": "GPE",
+      "count": 2,
+      "id": "China"
+    },
+    {
+      "label": "LOC",
+      "count": 1,
+      "id": "the East China Sea"
+    },
+    {
+      "label": "LOC",
+      "count": 1,
+      "id": "South China Sea"
+    },
+    {
+      "label": "NORP",
+      "count": 2,
+      "id": "Indian"
+    },
+    {
+      "label": "GPE",
+      "count": 2,
+      "id": "Vietnam"
+    },
+    {
+      "label": "LOC",
+      "count": 1,
+      "id": "Mount Kailash"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Tibet Autonomous Region"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Daali Dhananjaya"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Karnataka HC"
+    },
+    {
+      "label": "ORG",
+      "count": 2,
+      "id": "the High Court"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "M.V."
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "IHRD"
+    },
+    {
+      "label": "NORP",
+      "count": 1,
+      "id": "Western Ghats"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "CWS"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Amaravati"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Undavalli"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Odisha\u2019s"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Muttukad"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the BCC Arts and Sports Club"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "TTD\u2019s BIRRD Trust"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Devikulam"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Yathindra"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Kurnool"
+    },
+    {
+      "label": "PERSON",
+      "count": 2,
+      "id": "Jaleel"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "MSF"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "UDF"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Sugathan\u2019s Viyyur"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "S. Janaki"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Joseph Olikkalkoonal"
+    },
+    {
+      "label": "PERSON",
+      "count": 2,
+      "id": "Vijayendra"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "North Karnataka"
+    },
+    {
+      "label": "ORG",
+      "count": 2,
+      "id": "BJP State"
+    },
+    {
+      "label": "ORG",
+      "count": 4,
+      "id": "State"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "JSP"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Vizianagaram"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "BIS"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Visakhapatnam"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Maha Satyagraha"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Nandyal"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "RARS"
+    },
+    {
+      "label": "ORG",
+      "count": 2,
+      "id": "NMC"
+    },
+    {
+      "label": "ORG",
+      "count": 4,
+      "id": "MBBS"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Government Medical College"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Siddhartha Medical College"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "A.P"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Kanaka Durga"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Temple Executive"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Sri Kanaka Durga Nagar"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Ladakh Administration"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Autonomous Hill Development Council"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Ashish Kundra"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Supreme Court"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Chennai"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Bharathi"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Bidadi Township"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Bidadi"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "D. K. Shivakumar"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Union"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "H.D. Kumaraswamy"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Kalaburagi"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Panegaon"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Piduguralla Government Medical College"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Palnadu"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Rail India Technical and Economic Service"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Cyberabad"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "CSR"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Puzhal"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "M. Veerapandian"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "SCCL"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Kishan Reddy"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Coal"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "EPF"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "ESI"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Fox Sagar (Jeedimetla"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Ameenpur Lake"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Saroornagar Lake"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Technopark"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "MAYA-V1"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "NILA III"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "SAISI"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "COSPAR-1"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Jubilee Hills"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Pala"
+    },
+    {
+      "label": "NORP",
+      "count": 1,
+      "id": "Varghese"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Mary"
+    },
+    {
+      "label": "NORP",
+      "count": 1,
+      "id": "Kakinada"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Hyderabad"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Alampur Montessori School"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Kalyanamma"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "DoT"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "R. Sugathan"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Viyyur"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "The Thiruvananthapuram Corporation"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Anti-Social Activities (Prevention) Act"
+    },
+    {
+      "label": "GPE",
+      "count": 2,
+      "id": "Mysuru"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Kannada"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Vatal Nagaraj"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Nagaraj"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "SIT"
+    },
+    {
+      "label": "NORP",
+      "count": 1,
+      "id": "Ram"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Ram Janmabhoomi Teerth Kshetra Trust"
+    },
+    {
+      "label": "ORG",
+      "count": 3,
+      "id": "Uttar Pradesh"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "FIR"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Jagannath Rath Yatra"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "SOP"
+    },
+    {
+      "label": "NORP",
+      "count": 1,
+      "id": "\u2019s State"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Voter Facilitation Centre"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Vastrad"
+    },
+    {
+      "label": "ORG",
+      "count": 2,
+      "id": "SIR"
+    },
+    {
+      "label": "NORP",
+      "count": 1,
+      "id": "Russian"
+    },
+    {
+      "label": "ORG",
+      "count": 3,
+      "id": "ECA"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "DU UG"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Delhi University"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Matthew VanDyke"
+    },
+    {
+      "label": "GPE",
+      "count": 3,
+      "id": "Nepal"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "The Uttar Pradesh Police"
+    },
+    {
+      "label": "PERSON",
+      "count": 2,
+      "id": "Gauripur Jama Masjid"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Explained"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Kolkata"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Netaji Subhas"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Lucknow-Kanpur Expressway"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Rajnath Singh"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the Lucknow-Kanpur National Expressway"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "NE-6"
+    },
+    {
+      "label": "PERSON",
+      "count": 2,
+      "id": "Kanpur"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Union Road Transport"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Nitin Gadkari"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Yogi Adityanath"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Lucknow"
+    },
+    {
+      "label": "PERSON",
+      "count": 2,
+      "id": "Sam Neill"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Peaky Blinders'"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Alan Grant"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "dinosaurs,&nbsp;Neill"
+    },
+    {
+      "label": "NORP",
+      "count": 1,
+      "id": "British"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Chester Campbell"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Shelby"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Peaky Blinders"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Bihar"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Muzaffarpur"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Thatia"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Sakra"
+    },
+    {
+      "label": "PERSON",
+      "count": 4,
+      "id": "Ashutosh Tiwari"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Bharatiya Janata Party's"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Madhya Pradesh"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Narottam Mishra's"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Yastika"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Kranti"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "The Women in Blue"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the Home of Cricket"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Yastika Bhatia"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Kranti Gaud"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Sneh Rana"
+    },
+    {
+      "label": "PERSON",
+      "count": 2,
+      "id": "Manmohan Singh"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "CEC"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Quraishi"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the Election Commission of India"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "ECI"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Nepal's Gen Z"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Balen Shah"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "EXPLAINED"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Kathmandu"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Balen Shah's"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Marvel"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Marvel Studios"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Doomsday"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the Marvel Cinematic Universe"
+    },
+    {
+      "label": "PERSON",
+      "count": 2,
+      "id": "Avengers"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the X-Men"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Playing XI"
+    },
+    {
+      "label": "ORG",
+      "count": 2,
+      "id": "ODI"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Royal Challengers"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Jacob Bethell"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Bethell"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "Ben Duckett"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Edgbaston"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Birmingham"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "EXCLUSIVE"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Bharatiya Janata Party"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Madhya Pradesh's"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "the United States"
+    },
+    {
+      "label": "LOC",
+      "count": 1,
+      "id": "the Middle East"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Thackrey"
+    },
+    {
+      "label": "ORG",
+      "count": 2,
+      "id": "CJP"
+    },
+    {
+      "label": "LOC",
+      "count": 1,
+      "id": "Sonam Wangchuk"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Jantar Mantar"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Pradhan"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "NTA"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Parliament"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "The Industries and Commerce Department"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "MoUs"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Letters of Intent (LoIs"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Nagaland\u2019s Sukhovi"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "LG"
+    },
+    {
+      "label": "GPE",
+      "count": 1,
+      "id": "Jammu"
+    },
+    {
+      "label": "LOC",
+      "count": 1,
+      "id": "Kashmir"
+    },
+    {
+      "label": "PERSON",
+      "count": 2,
+      "id": "Omar Abdullah"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "National Conference"
+    },
+    {
+      "label": "GPE",
+      "count": 3,
+      "id": "Srinagar"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "DGP"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Naqshband Sahib"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "J&K CM"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "National Conference (NC"
+    },
+    {
+      "label": "PERSON",
+      "count": 1,
+      "id": "SY Quraishi"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Election Commission"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "the Samajwadi Party"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "The Samajwadi Party's"
+    },
+    {
+      "label": "ORG",
+      "count": 1,
+      "id": "Ayodhya"
+    },
+    {
+      "label": "PERSON",
+      "count": 2,
+      "id": "Bhagwant Mann"
+    },
+    {
+      "label": "NORP",
+      "count": 1,
+      "id": "Punjab"
+    },
+    {
+      "label": "ORG",
+      "count": 2,
+      "id": "Kanshi Ram"
+    }
+  ],
+  "edges": [
+    {
+      "weight": 1,
+      "articles": [
+        2221
+      ],
+      "source": "SC",
+      "target": "Reliance Group"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2221
+      ],
+      "source": "SC",
+      "target": "CBI"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2221
+      ],
+      "source": "SC",
+      "target": "the Supreme Court"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2221
+      ],
+      "source": "SC",
+      "target": "Surya Kant"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2221
+      ],
+      "source": "SC",
+      "target": "ED"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "SC",
+      "target": "Bench"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "SC",
+      "target": "H.D. Revanna\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "SC",
+      "target": "Karnataka"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "SC",
+      "target": "the High Court\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "SC",
+      "target": "High Court"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "SC",
+      "target": "Apex"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2149
+      ],
+      "source": "SC",
+      "target": "KPSC"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2126
+      ],
+      "source": "SC",
+      "target": "Kerala"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2221
+      ],
+      "source": "CBI",
+      "target": "Reliance Group"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2221
+      ],
+      "source": "CBI",
+      "target": "the Supreme Court"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2221
+      ],
+      "source": "CBI",
+      "target": "Surya Kant"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2221
+      ],
+      "source": "CBI",
+      "target": "ED"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2221
+      ],
+      "source": "ED",
+      "target": "Reliance Group"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2221
+      ],
+      "source": "ED",
+      "target": "the Supreme Court"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2221
+      ],
+      "source": "ED",
+      "target": "Surya Kant"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2081
+      ],
+      "source": "ED",
+      "target": "Kerala"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2221
+      ],
+      "source": "Reliance Group",
+      "target": "the Supreme Court"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2221
+      ],
+      "source": "Reliance Group",
+      "target": "Surya Kant"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2221
+      ],
+      "source": "the Supreme Court",
+      "target": "Surya Kant"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2220
+      ],
+      "source": "Lindsay Graham's",
+      "target": "Iran"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2220
+      ],
+      "source": "Lindsay Graham's",
+      "target": "Lindsey Graham\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2220
+      ],
+      "source": "Lindsay Graham's",
+      "target": "Russia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2220
+      ],
+      "source": "Lindsay Graham's",
+      "target": "Israel"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2220
+      ],
+      "source": "Russia",
+      "target": "Iran"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2220
+      ],
+      "source": "Russia",
+      "target": "Lindsey Graham\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2220
+      ],
+      "source": "Russia",
+      "target": "Israel"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2220
+      ],
+      "source": "Israel",
+      "target": "Iran"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2220
+      ],
+      "source": "Israel",
+      "target": "Lindsey Graham\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2220
+      ],
+      "source": "Iran",
+      "target": "Lindsey Graham\u2019s"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2217,
+        2033
+      ],
+      "source": "Iran",
+      "target": "Donald Trump"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2217,
+        2033
+      ],
+      "source": "Iran",
+      "target": "US"
+    },
+    {
+      "weight": 3,
+      "articles": [
+        2217,
+        2209,
+        2033
+      ],
+      "source": "Iran",
+      "target": "Hormuz"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2209
+      ],
+      "source": "Iran",
+      "target": "the Strait and America"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2209,
+        2117
+      ],
+      "source": "Iran",
+      "target": "U.S."
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2209
+      ],
+      "source": "Iran",
+      "target": "Iranian"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2209,
+        2033
+      ],
+      "source": "Iran",
+      "target": "Trump"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2209
+      ],
+      "source": "Iran",
+      "target": "Strait of"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2199
+      ],
+      "source": "Iran",
+      "target": "Lindsey Graham"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2199
+      ],
+      "source": "Iran",
+      "target": "the South Carolina"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2199
+      ],
+      "source": "Iran",
+      "target": "Ukraine&#039;s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2199
+      ],
+      "source": "Iran",
+      "target": "Kyiv"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2117,
+        2033
+      ],
+      "source": "Iran",
+      "target": "the Strait of Hormuz"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "Iran",
+      "target": "U.K."
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "Iran",
+      "target": "Harakat Ashab al-Yamin al-Islamia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "Iran",
+      "target": "the Islamic Movement of the Companions of the Right"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "Iran",
+      "target": "Revolutionary Guard"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "Iran",
+      "target": "IMCR"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "Iran",
+      "target": "Jewish"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "Iran",
+      "target": "the Middle East"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "Iran",
+      "target": "the United States"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2219
+      ],
+      "source": "Fans",
+      "target": "NFL"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2219
+      ],
+      "source": "Fans",
+      "target": "Maxx Crosby"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2219
+      ],
+      "source": "Maxx Crosby",
+      "target": "NFL"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2217,
+        2033
+      ],
+      "source": "US",
+      "target": "Donald Trump"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2217,
+        2033
+      ],
+      "source": "US",
+      "target": "Hormuz"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2192
+      ],
+      "source": "US",
+      "target": "pro-Iran"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2192,
+        2033
+      ],
+      "source": "US",
+      "target": "Trump"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2192
+      ],
+      "source": "US",
+      "target": "PM Ali al-Zaidi"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2192
+      ],
+      "source": "US",
+      "target": "Iraqi"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2047
+      ],
+      "source": "US",
+      "target": "Nepal"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2047
+      ],
+      "source": "US",
+      "target": "The Uttar Pradesh Police"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2047
+      ],
+      "source": "US",
+      "target": "India"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2047
+      ],
+      "source": "US",
+      "target": "Matthew VanDyke"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "US",
+      "target": "the Strait of Hormuz"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "US",
+      "target": "the Middle East"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "US",
+      "target": "the United States"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2217,
+        2033
+      ],
+      "source": "Hormuz",
+      "target": "Donald Trump"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2209
+      ],
+      "source": "Hormuz",
+      "target": "the Strait and America"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2209
+      ],
+      "source": "Hormuz",
+      "target": "U.S."
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2209
+      ],
+      "source": "Hormuz",
+      "target": "Iranian"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2209,
+        2033
+      ],
+      "source": "Hormuz",
+      "target": "Trump"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2209
+      ],
+      "source": "Hormuz",
+      "target": "Strait of"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "Hormuz",
+      "target": "the Strait of Hormuz"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "Hormuz",
+      "target": "the Middle East"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "Hormuz",
+      "target": "the United States"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "Donald Trump",
+      "target": "the Strait of Hormuz"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "Donald Trump",
+      "target": "the Middle East"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "Donald Trump",
+      "target": "the United States"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "Donald Trump",
+      "target": "Trump"
+    },
+    {
+      "weight": 4,
+      "articles": [
+        2216,
+        2050,
+        2040,
+        2036
+      ],
+      "source": "India",
+      "target": "England"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2114
+      ],
+      "source": "India",
+      "target": "Defence Ministry"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2114
+      ],
+      "source": "India",
+      "target": "Tokyo"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2114
+      ],
+      "source": "India",
+      "target": "Defence Policy Dialogue"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2114,
+        2110
+      ],
+      "source": "India",
+      "target": "Japan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2110
+      ],
+      "source": "India",
+      "target": "the East China Sea"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2110
+      ],
+      "source": "India",
+      "target": "China"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2110
+      ],
+      "source": "India",
+      "target": "South China Sea"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2047
+      ],
+      "source": "India",
+      "target": "Nepal"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2047
+      ],
+      "source": "India",
+      "target": "The Uttar Pradesh Police"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2047
+      ],
+      "source": "India",
+      "target": "Matthew VanDyke"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "India",
+      "target": "the Home of Cricket"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "India",
+      "target": "Yastika"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "India",
+      "target": "Yastika Bhatia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "India",
+      "target": "Kranti Gaud"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "India",
+      "target": "Sneh Rana"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "India",
+      "target": "Kranti"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "India",
+      "target": "The Women in Blue"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "India",
+      "target": "Jacob Bethell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "India",
+      "target": "Ben Duckett"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "India",
+      "target": "Bengaluru"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "India",
+      "target": "Royal Challengers"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "India",
+      "target": "Bethell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "India",
+      "target": "Edgbaston"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "India",
+      "target": "Birmingham"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "India",
+      "target": "Playing XI"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "India",
+      "target": "ODI"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2116
+      ],
+      "source": "England",
+      "target": "Wales"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "England",
+      "target": "the Home of Cricket"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "England",
+      "target": "Yastika"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "England",
+      "target": "Yastika Bhatia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "England",
+      "target": "Kranti Gaud"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "England",
+      "target": "Sneh Rana"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "England",
+      "target": "Kranti"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "England",
+      "target": "The Women in Blue"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "England",
+      "target": "Jacob Bethell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "England",
+      "target": "Ben Duckett"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "England",
+      "target": "Bengaluru"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "England",
+      "target": "Royal Challengers"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "England",
+      "target": "Bethell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "England",
+      "target": "Edgbaston"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "England",
+      "target": "Birmingham"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "England",
+      "target": "Playing XI"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "England",
+      "target": "ODI"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2214,
+        2180
+      ],
+      "source": "Naidu",
+      "target": "Polavaram"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2214
+      ],
+      "source": "Naidu",
+      "target": "Andhra Pradesh"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2180
+      ],
+      "source": "Naidu",
+      "target": "Cotton Barrage"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2180
+      ],
+      "source": "Naidu",
+      "target": "Godavari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2214
+      ],
+      "source": "Polavaram",
+      "target": "Andhra Pradesh"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2180
+      ],
+      "source": "Polavaram",
+      "target": "Cotton Barrage"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2180
+      ],
+      "source": "Polavaram",
+      "target": "Godavari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2109
+      ],
+      "source": "Andhra Pradesh",
+      "target": "Tamil Nadu"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2109
+      ],
+      "source": "Andhra Pradesh",
+      "target": "Indian"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2109
+      ],
+      "source": "Andhra Pradesh",
+      "target": "Vietnam"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2109
+      ],
+      "source": "Andhra Pradesh",
+      "target": "Kerala"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2102
+      ],
+      "source": "Andhra Pradesh",
+      "target": "Odisha\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2086
+      ],
+      "source": "Andhra Pradesh",
+      "target": "Government Medical College"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2086
+      ],
+      "source": "Andhra Pradesh",
+      "target": "MBBS"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2086
+      ],
+      "source": "Andhra Pradesh",
+      "target": "NMC"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2086
+      ],
+      "source": "Andhra Pradesh",
+      "target": "Siddhartha Medical College"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2086
+      ],
+      "source": "Andhra Pradesh",
+      "target": "Vijayawada"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2213
+      ],
+      "source": "Crypt",
+      "target": "Newsweek the &quot;remarkable"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2213
+      ],
+      "source": "Crypt",
+      "target": "Nata\u0161a \u0160arki\u0107"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2213
+      ],
+      "source": "Nata\u0161a \u0160arki\u0107",
+      "target": "Newsweek the &quot;remarkable"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2211
+      ],
+      "source": "Kondepi",
+      "target": "BC"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2211
+      ],
+      "source": "Kondepi",
+      "target": "the BC Welfare"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2211
+      ],
+      "source": "Kondepi",
+      "target": "Singarayakonda"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2211
+      ],
+      "source": "Kondepi",
+      "target": "Dola Sree Bala Veeranjaneya Swamy"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2211
+      ],
+      "source": "Dola Sree Bala Veeranjaneya Swamy",
+      "target": "BC"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2211
+      ],
+      "source": "Dola Sree Bala Veeranjaneya Swamy",
+      "target": "the BC Welfare"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2211
+      ],
+      "source": "Dola Sree Bala Veeranjaneya Swamy",
+      "target": "Singarayakonda"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2211
+      ],
+      "source": "BC",
+      "target": "the BC Welfare"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2211
+      ],
+      "source": "BC",
+      "target": "Singarayakonda"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2211
+      ],
+      "source": "Singarayakonda",
+      "target": "the BC Welfare"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2210
+      ],
+      "source": "Muhammad Ali",
+      "target": "Ali"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2209
+      ],
+      "source": "Trump",
+      "target": "the Strait and America"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2209
+      ],
+      "source": "Trump",
+      "target": "U.S."
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2209
+      ],
+      "source": "Trump",
+      "target": "Iranian"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2209
+      ],
+      "source": "Trump",
+      "target": "Strait of"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2192
+      ],
+      "source": "Trump",
+      "target": "pro-Iran"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2192
+      ],
+      "source": "Trump",
+      "target": "PM Ali al-Zaidi"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2192
+      ],
+      "source": "Trump",
+      "target": "Iraqi"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "Trump",
+      "target": "the Strait of Hormuz"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "Trump",
+      "target": "the Middle East"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "Trump",
+      "target": "the United States"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2209
+      ],
+      "source": "U.S.",
+      "target": "the Strait and America"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2209
+      ],
+      "source": "U.S.",
+      "target": "Iranian"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2209
+      ],
+      "source": "U.S.",
+      "target": "Strait of"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2128
+      ],
+      "source": "U.S.",
+      "target": "Kerala"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2128
+      ],
+      "source": "U.S.",
+      "target": "Kozhikode"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2128
+      ],
+      "source": "U.S.",
+      "target": "CorroHealth Infotech Private Limited"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2117
+      ],
+      "source": "U.S.",
+      "target": "the Strait of Hormuz"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2209
+      ],
+      "source": "Strait of",
+      "target": "the Strait and America"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2209
+      ],
+      "source": "Strait of",
+      "target": "Iranian"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2209
+      ],
+      "source": "Iranian",
+      "target": "the Strait and America"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2207
+      ],
+      "source": "Nagaland IED",
+      "target": "Sukhovi"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2207
+      ],
+      "source": "Nagaland IED",
+      "target": "Dimapur"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2207
+      ],
+      "source": "Sukhovi",
+      "target": "Dimapur"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2206
+      ],
+      "source": "Bhubaneswar",
+      "target": "Cop"
+    },
+    {
+      "weight": 3,
+      "articles": [
+        2205,
+        2041,
+        2035
+      ],
+      "source": "BJP",
+      "target": "Datia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2205
+      ],
+      "source": "BJP",
+      "target": "Mishra"
+    },
+    {
+      "weight": 3,
+      "articles": [
+        2205,
+        2041,
+        2035
+      ],
+      "source": "BJP",
+      "target": "Narottam Mishra"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2205
+      ],
+      "source": "BJP",
+      "target": "Shivraj Chouhan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2122
+      ],
+      "source": "BJP",
+      "target": "Rajeev Chandrasekhar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2122
+      ],
+      "source": "BJP",
+      "target": "NSS"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2122
+      ],
+      "source": "BJP",
+      "target": "C.P. Radhakrishnan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "BJP",
+      "target": "Viyyur"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "BJP",
+      "target": "The Thiruvananthapuram Corporation"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "BJP",
+      "target": "the High Court"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "BJP",
+      "target": "Kerala"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "BJP",
+      "target": "Anti-Social Activities (Prevention) Act"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "BJP",
+      "target": "R. Sugathan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2041
+      ],
+      "source": "BJP",
+      "target": "Madhya Pradesh"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2041,
+        2035
+      ],
+      "source": "BJP",
+      "target": "Ashutosh Tiwari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2041
+      ],
+      "source": "BJP",
+      "target": "Bharatiya Janata Party's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2041
+      ],
+      "source": "BJP",
+      "target": "Narottam Mishra's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2035
+      ],
+      "source": "BJP",
+      "target": "Bharatiya Janata Party"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2035
+      ],
+      "source": "BJP",
+      "target": "Madhya Pradesh's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2035
+      ],
+      "source": "BJP",
+      "target": "EXCLUSIVE"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2027
+      ],
+      "source": "BJP",
+      "target": "National Conference (NC"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2027
+      ],
+      "source": "BJP",
+      "target": "Srinagar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2027
+      ],
+      "source": "BJP",
+      "target": "Omar Abdullah"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2027
+      ],
+      "source": "BJP",
+      "target": "J&K CM"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2024
+      ],
+      "source": "BJP",
+      "target": "Uttar Pradesh"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2024
+      ],
+      "source": "BJP",
+      "target": "the Samajwadi Party"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2024
+      ],
+      "source": "BJP",
+      "target": "The Samajwadi Party's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2024
+      ],
+      "source": "BJP",
+      "target": "Ayodhya"
+    },
+    {
+      "weight": 3,
+      "articles": [
+        2205,
+        2041,
+        2035
+      ],
+      "source": "Narottam Mishra",
+      "target": "Datia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2205
+      ],
+      "source": "Narottam Mishra",
+      "target": "Mishra"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2205
+      ],
+      "source": "Narottam Mishra",
+      "target": "Shivraj Chouhan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2041
+      ],
+      "source": "Narottam Mishra",
+      "target": "Madhya Pradesh"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2041,
+        2035
+      ],
+      "source": "Narottam Mishra",
+      "target": "Ashutosh Tiwari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2041
+      ],
+      "source": "Narottam Mishra",
+      "target": "Bharatiya Janata Party's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2041
+      ],
+      "source": "Narottam Mishra",
+      "target": "Narottam Mishra's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2035
+      ],
+      "source": "Narottam Mishra",
+      "target": "Bharatiya Janata Party"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2035
+      ],
+      "source": "Narottam Mishra",
+      "target": "Madhya Pradesh's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2035
+      ],
+      "source": "Narottam Mishra",
+      "target": "EXCLUSIVE"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2205
+      ],
+      "source": "Datia",
+      "target": "Mishra"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2205
+      ],
+      "source": "Datia",
+      "target": "Shivraj Chouhan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2041
+      ],
+      "source": "Datia",
+      "target": "Madhya Pradesh"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2041,
+        2035
+      ],
+      "source": "Datia",
+      "target": "Ashutosh Tiwari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2041
+      ],
+      "source": "Datia",
+      "target": "Bharatiya Janata Party's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2041
+      ],
+      "source": "Datia",
+      "target": "Narottam Mishra's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2035
+      ],
+      "source": "Datia",
+      "target": "Bharatiya Janata Party"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2035
+      ],
+      "source": "Datia",
+      "target": "Madhya Pradesh's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2035
+      ],
+      "source": "Datia",
+      "target": "EXCLUSIVE"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2205
+      ],
+      "source": "Mishra",
+      "target": "Shivraj Chouhan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2204
+      ],
+      "source": "Prince William",
+      "target": "King Charles"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2204
+      ],
+      "source": "Prince William",
+      "target": "Newsweek"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2204
+      ],
+      "source": "Prince William",
+      "target": "Harry"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2204
+      ],
+      "source": "Harry",
+      "target": "King Charles"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2204
+      ],
+      "source": "Harry",
+      "target": "Newsweek"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2204
+      ],
+      "source": "King Charles",
+      "target": "Newsweek"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2202
+      ],
+      "source": "KTR",
+      "target": "Karimnagar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2202
+      ],
+      "source": "KTR",
+      "target": "Telangana"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2202
+      ],
+      "source": "Telangana",
+      "target": "Karimnagar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2201
+      ],
+      "source": "Telangana",
+      "target": "Karnataka"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2164
+      ],
+      "source": "Telangana",
+      "target": "AI"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2190
+      ],
+      "source": "Karnataka",
+      "target": "Karnataka\u2019s"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2190,
+        2059
+      ],
+      "source": "Karnataka",
+      "target": "D.K. Shivakumar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2190
+      ],
+      "source": "Karnataka",
+      "target": "Tamil Nadu"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2161
+      ],
+      "source": "Karnataka",
+      "target": "Odisha"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2154
+      ],
+      "source": "Karnataka",
+      "target": "Hindu"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2154
+      ],
+      "source": "Karnataka",
+      "target": "Nalme Nachiyar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2153
+      ],
+      "source": "Karnataka",
+      "target": "the Karnataka Legislative Assembly"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2153
+      ],
+      "source": "Karnataka",
+      "target": "the Transgender Persons (Protection of Rights"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2153
+      ],
+      "source": "Karnataka",
+      "target": "the Central Government"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2153
+      ],
+      "source": "Karnataka",
+      "target": "the State Government"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "Karnataka",
+      "target": "Bench"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "Karnataka",
+      "target": "H.D. Revanna\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "Karnataka",
+      "target": "the High Court\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "Karnataka",
+      "target": "High Court"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "Karnataka",
+      "target": "Apex"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "Karnataka",
+      "target": "Nagaraj"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "Karnataka",
+      "target": "Kannada"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "Karnataka",
+      "target": "Mysuru"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "Karnataka",
+      "target": "Vatal Nagaraj"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "Karnataka",
+      "target": "State"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2054
+      ],
+      "source": "Karnataka",
+      "target": "SOP"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2199
+      ],
+      "source": "Lindsey Graham",
+      "target": "the South Carolina"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2199
+      ],
+      "source": "Lindsey Graham",
+      "target": "Ukraine&#039;s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2199
+      ],
+      "source": "Lindsey Graham",
+      "target": "Kyiv"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2199
+      ],
+      "source": "Ukraine&#039;s",
+      "target": "the South Carolina"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2199
+      ],
+      "source": "Ukraine&#039;s",
+      "target": "Kyiv"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2199
+      ],
+      "source": "Kyiv",
+      "target": "the South Carolina"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2198
+      ],
+      "source": "Islamic",
+      "target": "Suffolk.</p"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2198
+      ],
+      "source": "Islamic",
+      "target": "Suffolk"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2198
+      ],
+      "source": "Suffolk",
+      "target": "Suffolk.</p"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2196
+      ],
+      "source": "Kerala",
+      "target": "State Planning Board"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2196
+      ],
+      "source": "Kerala",
+      "target": "PSC"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2133
+      ],
+      "source": "Kerala",
+      "target": "K. Muraleedharan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2133
+      ],
+      "source": "Kerala",
+      "target": "Dewaswom Minister"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2129
+      ],
+      "source": "Kerala",
+      "target": "Aranmula"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2129
+      ],
+      "source": "Kerala",
+      "target": "Abraham Kalamannil"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2129
+      ],
+      "source": "Kerala",
+      "target": "KGS Group"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2128
+      ],
+      "source": "Kerala",
+      "target": "Kozhikode"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2128
+      ],
+      "source": "Kerala",
+      "target": "CorroHealth Infotech Private Limited"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "Kerala",
+      "target": "Kerala Social Security Mission"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "Kerala",
+      "target": "COVID-19"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "Kerala",
+      "target": "Finance"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "Kerala",
+      "target": "Mohammed Asheel"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "Kerala",
+      "target": "Chain"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "Kerala",
+      "target": "KSSM"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2109
+      ],
+      "source": "Kerala",
+      "target": "Tamil Nadu"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2109
+      ],
+      "source": "Kerala",
+      "target": "Indian"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2109,
+        2052
+      ],
+      "source": "Kerala",
+      "target": "Vietnam"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2098
+      ],
+      "source": "Kerala",
+      "target": "Devikulam"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "Kerala",
+      "target": "Viyyur"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "Kerala",
+      "target": "The Thiruvananthapuram Corporation"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "Kerala",
+      "target": "the High Court"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "Kerala",
+      "target": "Anti-Social Activities (Prevention) Act"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "Kerala",
+      "target": "R. Sugathan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2196
+      ],
+      "source": "PSC",
+      "target": "State Planning Board"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2193
+      ],
+      "source": "Iraq",
+      "target": "Iraqi"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2192
+      ],
+      "source": "Iraqi",
+      "target": "pro-Iran"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2192
+      ],
+      "source": "Iraqi",
+      "target": "PM Ali al-Zaidi"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2192
+      ],
+      "source": "PM Ali al-Zaidi",
+      "target": "pro-Iran"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2190
+      ],
+      "source": "D.K. Shivakumar",
+      "target": "Karnataka\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2190
+      ],
+      "source": "D.K. Shivakumar",
+      "target": "Tamil Nadu"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2097
+      ],
+      "source": "D.K. Shivakumar",
+      "target": "Yathindra"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "D.K. Shivakumar",
+      "target": "Nagaraj"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "D.K. Shivakumar",
+      "target": "Kannada"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "D.K. Shivakumar",
+      "target": "Mysuru"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "D.K. Shivakumar",
+      "target": "Vatal Nagaraj"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "D.K. Shivakumar",
+      "target": "State"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2190
+      ],
+      "source": "Karnataka\u2019s",
+      "target": "Tamil Nadu"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2109
+      ],
+      "source": "Tamil Nadu",
+      "target": "Indian"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2109
+      ],
+      "source": "Tamil Nadu",
+      "target": "Vietnam"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2188
+      ],
+      "source": "Tahir Hussain",
+      "target": "Aam Aadmi Party"
+    },
+    {
+      "weight": 3,
+      "articles": [
+        2188,
+        2034,
+        2026
+      ],
+      "source": "Tahir Hussain",
+      "target": "IB"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2188,
+        2026
+      ],
+      "source": "Tahir Hussain",
+      "target": "Sharma"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2188
+      ],
+      "source": "IB",
+      "target": "Aam Aadmi Party"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2188,
+        2026
+      ],
+      "source": "IB",
+      "target": "Sharma"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2188
+      ],
+      "source": "Sharma",
+      "target": "Aam Aadmi Party"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2187
+      ],
+      "source": "Nishad Moidu",
+      "target": "Guides"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2187
+      ],
+      "source": "Nishad Moidu",
+      "target": "Scouts"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2187
+      ],
+      "source": "Scouts",
+      "target": "Guides"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2186
+      ],
+      "source": "Nagaland",
+      "target": "the Christian Institute of Health Sciences"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2030
+      ],
+      "source": "Nagaland",
+      "target": "Nagaland\u2019s Sukhovi"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2185
+      ],
+      "source": "Ladakh",
+      "target": "Nubra"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2185
+      ],
+      "source": "Ladakh",
+      "target": "Zanskar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2185
+      ],
+      "source": "Ladakh",
+      "target": "Changthang"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2082
+      ],
+      "source": "Ladakh",
+      "target": "Ladakh Administration"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2082
+      ],
+      "source": "Ladakh",
+      "target": "Ashish Kundra"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2082
+      ],
+      "source": "Ladakh",
+      "target": "Autonomous Hill Development Council"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2185
+      ],
+      "source": "Nubra",
+      "target": "Zanskar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2185
+      ],
+      "source": "Nubra",
+      "target": "Changthang"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2185
+      ],
+      "source": "Changthang",
+      "target": "Zanskar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2184
+      ],
+      "source": "Sneako Drama Explained",
+      "target": "Streamer Faces Backlash"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2184
+      ],
+      "source": "Sneako Drama Explained",
+      "target": "Islam"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2184
+      ],
+      "source": "Sneako Drama Explained",
+      "target": "the Islamic Republic of New York-istan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2184
+      ],
+      "source": "Streamer Faces Backlash",
+      "target": "Islam"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2184
+      ],
+      "source": "Streamer Faces Backlash",
+      "target": "the Islamic Republic of New York-istan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2184
+      ],
+      "source": "the Islamic Republic of New York-istan",
+      "target": "Islam"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2183
+      ],
+      "source": "World Cup",
+      "target": "Spain"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2183
+      ],
+      "source": "World Cup",
+      "target": "Kylian Mbappe"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2183
+      ],
+      "source": "World Cup",
+      "target": "Lamine Yamal"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2183
+      ],
+      "source": "World Cup",
+      "target": "France"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2183
+      ],
+      "source": "France",
+      "target": "Spain"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2183
+      ],
+      "source": "France",
+      "target": "Kylian Mbappe"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2183
+      ],
+      "source": "France",
+      "target": "Lamine Yamal"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2183
+      ],
+      "source": "Spain",
+      "target": "Kylian Mbappe"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2183
+      ],
+      "source": "Spain",
+      "target": "Lamine Yamal"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2183
+      ],
+      "source": "Kylian Mbappe",
+      "target": "Lamine Yamal"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2182
+      ],
+      "source": "AEE",
+      "target": "APTransco"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2181
+      ],
+      "source": "Jagan",
+      "target": "Bhimavaram"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2088
+      ],
+      "source": "Jagan",
+      "target": "YSRCP"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2088
+      ],
+      "source": "Jagan",
+      "target": "Visakhapatnam"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2180
+      ],
+      "source": "Cotton Barrage",
+      "target": "Godavari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2179
+      ],
+      "source": "MLA",
+      "target": "Srikakulam"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2179
+      ],
+      "source": "MLA",
+      "target": "YSRCP"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2141
+      ],
+      "source": "MLA",
+      "target": "Yadgir"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2141
+      ],
+      "source": "MLA",
+      "target": "strech"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2141
+      ],
+      "source": "MLA",
+      "target": "Don Basco School"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2141
+      ],
+      "source": "MLA",
+      "target": "the City Municipal Council\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2179
+      ],
+      "source": "YSRCP",
+      "target": "Srikakulam"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2088
+      ],
+      "source": "YSRCP",
+      "target": "Visakhapatnam"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2053
+      ],
+      "source": "YSRCP",
+      "target": "\u2019s State"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2089
+      ],
+      "source": "Vijayawada",
+      "target": "BIS"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2086
+      ],
+      "source": "Vijayawada",
+      "target": "Government Medical College"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2086
+      ],
+      "source": "Vijayawada",
+      "target": "MBBS"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2086
+      ],
+      "source": "Vijayawada",
+      "target": "NMC"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2086
+      ],
+      "source": "Vijayawada",
+      "target": "Siddhartha Medical College"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2176
+      ],
+      "source": "Thamballapalle",
+      "target": "Janardhan Reddy"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2175
+      ],
+      "source": "State BJP",
+      "target": "Aadhaar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2175
+      ],
+      "source": "State BJP",
+      "target": "Statewide"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2175
+      ],
+      "source": "Aadhaar",
+      "target": "Statewide"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2171
+      ],
+      "source": "Jagannath Swamy",
+      "target": "Rathayatra"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2169
+      ],
+      "source": "Srisailam",
+      "target": "Shakambari Utsavam"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2169
+      ],
+      "source": "Srisailam",
+      "target": "Goddess"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2169
+      ],
+      "source": "Srisailam",
+      "target": "Shakambari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2169
+      ],
+      "source": "Srisailam",
+      "target": "Akkamahadevi Alankara Mandapam"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2169
+      ],
+      "source": "Shakambari Utsavam",
+      "target": "Goddess"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2169
+      ],
+      "source": "Shakambari Utsavam",
+      "target": "Shakambari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2169
+      ],
+      "source": "Shakambari Utsavam",
+      "target": "Akkamahadevi Alankara Mandapam"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2169
+      ],
+      "source": "Akkamahadevi Alankara Mandapam",
+      "target": "Goddess"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2169
+      ],
+      "source": "Akkamahadevi Alankara Mandapam",
+      "target": "Shakambari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2169
+      ],
+      "source": "Shakambari",
+      "target": "Goddess"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2168
+      ],
+      "source": "AI",
+      "target": "ALC"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2165
+      ],
+      "source": "Railway Board",
+      "target": "SCR"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2163
+      ],
+      "source": "Woman Sarpanch",
+      "target": "Nirmal"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2162
+      ],
+      "source": "BRS",
+      "target": "Komatireddy"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2162
+      ],
+      "source": "BRS",
+      "target": "R&B"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2162
+      ],
+      "source": "BRS",
+      "target": "Gadwal"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2162
+      ],
+      "source": "BRS",
+      "target": "Makthal Assembly"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2162
+      ],
+      "source": "R&B",
+      "target": "Komatireddy"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2162
+      ],
+      "source": "R&B",
+      "target": "Gadwal"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2162
+      ],
+      "source": "R&B",
+      "target": "Makthal Assembly"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2162
+      ],
+      "source": "Komatireddy",
+      "target": "Gadwal"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2162
+      ],
+      "source": "Komatireddy",
+      "target": "Makthal Assembly"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2162
+      ],
+      "source": "Makthal Assembly",
+      "target": "Gadwal"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2159
+      ],
+      "source": "Bonalu",
+      "target": "Ponnam Prabhakar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2157
+      ],
+      "source": "Mulugu",
+      "target": "Seethakka"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2154
+      ],
+      "source": "Hindu",
+      "target": "Nalme Nachiyar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2107
+      ],
+      "source": "Hindu",
+      "target": "Daali Dhananjaya"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2153
+      ],
+      "source": "the State Government",
+      "target": "the Karnataka Legislative Assembly"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2153
+      ],
+      "source": "the State Government",
+      "target": "the Transgender Persons (Protection of Rights"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2153
+      ],
+      "source": "the State Government",
+      "target": "the Central Government"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2153
+      ],
+      "source": "the Karnataka Legislative Assembly",
+      "target": "the Transgender Persons (Protection of Rights"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2153
+      ],
+      "source": "the Karnataka Legislative Assembly",
+      "target": "the Central Government"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2153
+      ],
+      "source": "the Transgender Persons (Protection of Rights",
+      "target": "the Central Government"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "H.D. Revanna\u2019s",
+      "target": "Bench"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "H.D. Revanna\u2019s",
+      "target": "the High Court\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "H.D. Revanna\u2019s",
+      "target": "High Court"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "H.D. Revanna\u2019s",
+      "target": "Apex"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "High Court",
+      "target": "Bench"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "High Court",
+      "target": "the High Court\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "High Court",
+      "target": "Apex"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "Apex",
+      "target": "Bench"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "Apex",
+      "target": "the High Court\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2152
+      ],
+      "source": "the High Court\u2019s",
+      "target": "Bench"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2150
+      ],
+      "source": "Bengaluru",
+      "target": "Prajwal Revanna"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2150
+      ],
+      "source": "Bengaluru",
+      "target": "Revanna"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2150
+      ],
+      "source": "Bengaluru",
+      "target": "H.D. Revanna"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2150
+      ],
+      "source": "Bengaluru",
+      "target": "Court"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2144
+      ],
+      "source": "Bengaluru",
+      "target": "Priyank Kharge"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Bengaluru",
+      "target": "Jacob Bethell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Bengaluru",
+      "target": "Ben Duckett"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Bengaluru",
+      "target": "Royal Challengers"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Bengaluru",
+      "target": "Bethell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Bengaluru",
+      "target": "Edgbaston"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Bengaluru",
+      "target": "Birmingham"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Bengaluru",
+      "target": "Playing XI"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Bengaluru",
+      "target": "ODI"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2150
+      ],
+      "source": "H.D. Revanna",
+      "target": "Prajwal Revanna"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2150
+      ],
+      "source": "H.D. Revanna",
+      "target": "Revanna"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2150
+      ],
+      "source": "H.D. Revanna",
+      "target": "Court"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2150,
+        2148
+      ],
+      "source": "Revanna",
+      "target": "Prajwal Revanna"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2150
+      ],
+      "source": "Revanna",
+      "target": "Court"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2148
+      ],
+      "source": "Revanna",
+      "target": "Karnataka High Court"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2148
+      ],
+      "source": "Revanna",
+      "target": "Germany"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2150
+      ],
+      "source": "Court",
+      "target": "Prajwal Revanna"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2148
+      ],
+      "source": "Prajwal Revanna",
+      "target": "Karnataka High Court"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2148
+      ],
+      "source": "Prajwal Revanna",
+      "target": "Germany"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2148
+      ],
+      "source": "Karnataka High Court",
+      "target": "Germany"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2147
+      ],
+      "source": "TTD",
+      "target": "G. Bhanuprakash Reddy"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2147
+      ],
+      "source": "TTD",
+      "target": "Shivakumar\u2019s \u2018Tirumala Nitya Harathi"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2147
+      ],
+      "source": "TTD",
+      "target": "Karnataka VIPs"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2147
+      ],
+      "source": "TTD",
+      "target": "the Karnataka CM\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2147
+      ],
+      "source": "Shivakumar\u2019s \u2018Tirumala Nitya Harathi",
+      "target": "G. Bhanuprakash Reddy"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2147
+      ],
+      "source": "Shivakumar\u2019s \u2018Tirumala Nitya Harathi",
+      "target": "Karnataka VIPs"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2147
+      ],
+      "source": "Shivakumar\u2019s \u2018Tirumala Nitya Harathi",
+      "target": "the Karnataka CM\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2147
+      ],
+      "source": "Karnataka VIPs",
+      "target": "G. Bhanuprakash Reddy"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2147
+      ],
+      "source": "Karnataka VIPs",
+      "target": "the Karnataka CM\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2147
+      ],
+      "source": "G. Bhanuprakash Reddy",
+      "target": "the Karnataka CM\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2141
+      ],
+      "source": "strech",
+      "target": "Yadgir"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2141
+      ],
+      "source": "strech",
+      "target": "Don Basco School"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2141
+      ],
+      "source": "strech",
+      "target": "the City Municipal Council\u2019s"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2141
+      ],
+      "source": "the City Municipal Council\u2019s",
+      "target": "Yadgir"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2141
+      ],
+      "source": "the City Municipal Council\u2019s",
+      "target": "Don Basco School"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2141
+      ],
+      "source": "Don Basco School",
+      "target": "Yadgir"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2140
+      ],
+      "source": "Congress",
+      "target": "Dasara"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2140
+      ],
+      "source": "Congress",
+      "target": "Tulunadu"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2091,
+        2085
+      ],
+      "source": "Congress",
+      "target": "Vijayendra"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2091
+      ],
+      "source": "Congress",
+      "target": "State"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2091,
+        2085
+      ],
+      "source": "Congress",
+      "target": "BJP State"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2091
+      ],
+      "source": "Congress",
+      "target": "North Karnataka"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2067
+      ],
+      "source": "Congress",
+      "target": "Pala"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2140
+      ],
+      "source": "Dasara",
+      "target": "Tulunadu"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2136
+      ],
+      "source": "Mysuru Industries Association",
+      "target": "the Seshadripuram Institution"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2136
+      ],
+      "source": "Mysuru Industries Association",
+      "target": "An Export Facilitation Centre"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2136
+      ],
+      "source": "An Export Facilitation Centre",
+      "target": "the Seshadripuram Institution"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2135
+      ],
+      "source": "the Street Vendors (",
+      "target": "Protection of Livelihood and Regulation of Street Vending"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2128
+      ],
+      "source": "Kozhikode",
+      "target": "CorroHealth Infotech Private Limited"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2133
+      ],
+      "source": "K. Muraleedharan",
+      "target": "Dewaswom Minister"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2132
+      ],
+      "source": "Malayali",
+      "target": "Travel Essentia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2130
+      ],
+      "source": "Youth Congress",
+      "target": "Joseph"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2129
+      ],
+      "source": "Aranmula",
+      "target": "Abraham Kalamannil"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2129
+      ],
+      "source": "Aranmula",
+      "target": "KGS Group"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2129
+      ],
+      "source": "KGS Group",
+      "target": "Abraham Kalamannil"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2127
+      ],
+      "source": "Wayanad",
+      "target": "National Tourism Summit"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2125
+      ],
+      "source": "District Industries Centres",
+      "target": "State Business Reform Action Plan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2125
+      ],
+      "source": "District Industries Centres",
+      "target": "SBRAP"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2125
+      ],
+      "source": "SBRAP",
+      "target": "State Business Reform Action Plan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "Chain",
+      "target": "Kerala Social Security Mission"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "Chain",
+      "target": "COVID-19"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "Chain",
+      "target": "Finance"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "Chain",
+      "target": "Mohammed Asheel"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "Chain",
+      "target": "KSSM"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "COVID-19",
+      "target": "Kerala Social Security Mission"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "COVID-19",
+      "target": "Finance"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "COVID-19",
+      "target": "Mohammed Asheel"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "COVID-19",
+      "target": "KSSM"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "Finance",
+      "target": "Kerala Social Security Mission"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "Finance",
+      "target": "Mohammed Asheel"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "Finance",
+      "target": "KSSM"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "Kerala Social Security Mission",
+      "target": "Mohammed Asheel"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "Kerala Social Security Mission",
+      "target": "KSSM"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2123
+      ],
+      "source": "Mohammed Asheel",
+      "target": "KSSM"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2122
+      ],
+      "source": "NSS",
+      "target": "Rajeev Chandrasekhar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2122
+      ],
+      "source": "NSS",
+      "target": "C.P. Radhakrishnan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2122
+      ],
+      "source": "Rajeev Chandrasekhar",
+      "target": "C.P. Radhakrishnan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2120
+      ],
+      "source": "Ishari K. Ganesh",
+      "target": "Madras High Court"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2119
+      ],
+      "source": "TVK",
+      "target": "Dindigul I. Leoni"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2119
+      ],
+      "source": "TVK",
+      "target": "Tamil Nadu Textbook Corporation"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2119,
+        2080
+      ],
+      "source": "TVK",
+      "target": "DMK"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2119
+      ],
+      "source": "TVK",
+      "target": "Layola Mani"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2080
+      ],
+      "source": "TVK",
+      "target": "Bharathi"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2080
+      ],
+      "source": "TVK",
+      "target": "Chennai"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2080
+      ],
+      "source": "TVK",
+      "target": "Supreme Court"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2119
+      ],
+      "source": "Layola Mani",
+      "target": "Dindigul I. Leoni"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2119
+      ],
+      "source": "Layola Mani",
+      "target": "Tamil Nadu Textbook Corporation"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2119
+      ],
+      "source": "Layola Mani",
+      "target": "DMK"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2119
+      ],
+      "source": "Tamil Nadu Textbook Corporation",
+      "target": "Dindigul I. Leoni"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2119
+      ],
+      "source": "Tamil Nadu Textbook Corporation",
+      "target": "DMK"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2119
+      ],
+      "source": "DMK",
+      "target": "Dindigul I. Leoni"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2080
+      ],
+      "source": "DMK",
+      "target": "Bharathi"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2080
+      ],
+      "source": "DMK",
+      "target": "Chennai"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2080
+      ],
+      "source": "DMK",
+      "target": "Supreme Court"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2118
+      ],
+      "source": "Tamil Nadu Government",
+      "target": "DVAC"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2118
+      ],
+      "source": "Tamil Nadu Government",
+      "target": "A. Arun"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2118
+      ],
+      "source": "Tamil Nadu Government",
+      "target": "Mageshwari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2118
+      ],
+      "source": "DVAC",
+      "target": "A. Arun"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2118
+      ],
+      "source": "DVAC",
+      "target": "Mageshwari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2118
+      ],
+      "source": "A. Arun",
+      "target": "Mageshwari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "the Strait of Hormuz",
+      "target": "the Middle East"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "the Strait of Hormuz",
+      "target": "the United States"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2114
+      ],
+      "source": "Japan",
+      "target": "Defence Ministry"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2114
+      ],
+      "source": "Japan",
+      "target": "Tokyo"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2114
+      ],
+      "source": "Japan",
+      "target": "Defence Policy Dialogue"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2110
+      ],
+      "source": "Japan",
+      "target": "the East China Sea"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2110
+      ],
+      "source": "Japan",
+      "target": "China"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2110
+      ],
+      "source": "Japan",
+      "target": "South China Sea"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2114
+      ],
+      "source": "Defence Policy Dialogue",
+      "target": "Defence Ministry"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2114
+      ],
+      "source": "Defence Policy Dialogue",
+      "target": "Tokyo"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2114
+      ],
+      "source": "Tokyo",
+      "target": "Defence Ministry"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2113
+      ],
+      "source": "London",
+      "target": "Jewish"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2112,
+        2111
+      ],
+      "source": "Jewish",
+      "target": "U.K."
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2112
+      ],
+      "source": "Jewish",
+      "target": "Manchester"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2112
+      ],
+      "source": "Jewish",
+      "target": "Yom Kippur"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "Jewish",
+      "target": "Harakat Ashab al-Yamin al-Islamia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "Jewish",
+      "target": "the Islamic Movement of the Companions of the Right"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "Jewish",
+      "target": "Revolutionary Guard"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "Jewish",
+      "target": "IMCR"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2112
+      ],
+      "source": "Manchester",
+      "target": "U.K."
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2112
+      ],
+      "source": "Manchester",
+      "target": "Yom Kippur"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2112
+      ],
+      "source": "U.K.",
+      "target": "Yom Kippur"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "U.K.",
+      "target": "Harakat Ashab al-Yamin al-Islamia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "U.K.",
+      "target": "the Islamic Movement of the Companions of the Right"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "U.K.",
+      "target": "Revolutionary Guard"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "U.K.",
+      "target": "IMCR"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "Revolutionary Guard",
+      "target": "Harakat Ashab al-Yamin al-Islamia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "Revolutionary Guard",
+      "target": "the Islamic Movement of the Companions of the Right"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "Revolutionary Guard",
+      "target": "IMCR"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "the Islamic Movement of the Companions of the Right",
+      "target": "Harakat Ashab al-Yamin al-Islamia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "the Islamic Movement of the Companions of the Right",
+      "target": "IMCR"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2111
+      ],
+      "source": "IMCR",
+      "target": "Harakat Ashab al-Yamin al-Islamia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2110
+      ],
+      "source": "China",
+      "target": "the East China Sea"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2110
+      ],
+      "source": "China",
+      "target": "South China Sea"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2108
+      ],
+      "source": "China",
+      "target": "Mount Kailash"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2108
+      ],
+      "source": "China",
+      "target": "Tibet Autonomous Region"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2108
+      ],
+      "source": "China",
+      "target": "Indian"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2110
+      ],
+      "source": "the East China Sea",
+      "target": "South China Sea"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2109
+      ],
+      "source": "Indian",
+      "target": "Vietnam"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2108
+      ],
+      "source": "Indian",
+      "target": "Mount Kailash"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2108
+      ],
+      "source": "Indian",
+      "target": "Tibet Autonomous Region"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2108
+      ],
+      "source": "Mount Kailash",
+      "target": "Tibet Autonomous Region"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2106
+      ],
+      "source": "Karnataka HC",
+      "target": "the High Court"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "the High Court",
+      "target": "Viyyur"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "the High Court",
+      "target": "The Thiruvananthapuram Corporation"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "the High Court",
+      "target": "Anti-Social Activities (Prevention) Act"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "the High Court",
+      "target": "R. Sugathan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2105
+      ],
+      "source": "M.V.",
+      "target": "IHRD"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2104
+      ],
+      "source": "Western Ghats",
+      "target": "CWS"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2103
+      ],
+      "source": "Amaravati",
+      "target": "Undavalli"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2100
+      ],
+      "source": "Muttukad",
+      "target": "the BCC Arts and Sports Club"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2095
+      ],
+      "source": "Jaleel",
+      "target": "MSF"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2094
+      ],
+      "source": "UDF",
+      "target": "Sugathan\u2019s Viyyur"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2093
+      ],
+      "source": "S. Janaki",
+      "target": "Joseph Olikkalkoonal"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2091
+      ],
+      "source": "Vijayendra",
+      "target": "State"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2091,
+        2085
+      ],
+      "source": "Vijayendra",
+      "target": "BJP State"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2091
+      ],
+      "source": "Vijayendra",
+      "target": "North Karnataka"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2091
+      ],
+      "source": "North Karnataka",
+      "target": "State"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2091
+      ],
+      "source": "North Karnataka",
+      "target": "BJP State"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2091
+      ],
+      "source": "BJP State",
+      "target": "State"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2074
+      ],
+      "source": "State",
+      "target": "M. Veerapandian"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2074
+      ],
+      "source": "State",
+      "target": "Puzhal"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2072
+      ],
+      "source": "State",
+      "target": "EPF"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2072
+      ],
+      "source": "State",
+      "target": "ESI"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "State",
+      "target": "Nagaraj"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "State",
+      "target": "Kannada"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "State",
+      "target": "Mysuru"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "State",
+      "target": "Vatal Nagaraj"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2090
+      ],
+      "source": "JSP",
+      "target": "Vizianagaram"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2087
+      ],
+      "source": "Maha Satyagraha",
+      "target": "Nandyal"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2087
+      ],
+      "source": "Maha Satyagraha",
+      "target": "RARS"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2087
+      ],
+      "source": "Nandyal",
+      "target": "RARS"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2086
+      ],
+      "source": "NMC",
+      "target": "Government Medical College"
+    },
+    {
+      "weight": 2,
+      "articles": [
+        2086,
+        2077
+      ],
+      "source": "NMC",
+      "target": "MBBS"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2086
+      ],
+      "source": "NMC",
+      "target": "Siddhartha Medical College"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2077
+      ],
+      "source": "NMC",
+      "target": "Piduguralla Government Medical College"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2077
+      ],
+      "source": "NMC",
+      "target": "Palnadu"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2086
+      ],
+      "source": "MBBS",
+      "target": "Government Medical College"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2086
+      ],
+      "source": "MBBS",
+      "target": "Siddhartha Medical College"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2077
+      ],
+      "source": "MBBS",
+      "target": "Piduguralla Government Medical College"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2077
+      ],
+      "source": "MBBS",
+      "target": "Palnadu"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2086
+      ],
+      "source": "Government Medical College",
+      "target": "Siddhartha Medical College"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2083
+      ],
+      "source": "Kanaka Durga",
+      "target": "Sri Kanaka Durga Nagar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2083
+      ],
+      "source": "Kanaka Durga",
+      "target": "Temple Executive"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2083
+      ],
+      "source": "Temple Executive",
+      "target": "Sri Kanaka Durga Nagar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2082
+      ],
+      "source": "Ladakh Administration",
+      "target": "Ashish Kundra"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2082
+      ],
+      "source": "Ladakh Administration",
+      "target": "Autonomous Hill Development Council"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2082
+      ],
+      "source": "Autonomous Hill Development Council",
+      "target": "Ashish Kundra"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2080
+      ],
+      "source": "Supreme Court",
+      "target": "Bharathi"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2080
+      ],
+      "source": "Supreme Court",
+      "target": "Chennai"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2080
+      ],
+      "source": "Chennai",
+      "target": "Bharathi"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2079
+      ],
+      "source": "Bidadi Township",
+      "target": "Union"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2079
+      ],
+      "source": "Bidadi Township",
+      "target": "D. K. Shivakumar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2079
+      ],
+      "source": "Bidadi Township",
+      "target": "Bidadi"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2079
+      ],
+      "source": "Bidadi Township",
+      "target": "H.D. Kumaraswamy"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2079
+      ],
+      "source": "Bidadi",
+      "target": "Union"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2079
+      ],
+      "source": "Bidadi",
+      "target": "D. K. Shivakumar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2079
+      ],
+      "source": "Bidadi",
+      "target": "H.D. Kumaraswamy"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2079
+      ],
+      "source": "D. K. Shivakumar",
+      "target": "Union"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2079
+      ],
+      "source": "D. K. Shivakumar",
+      "target": "H.D. Kumaraswamy"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2079
+      ],
+      "source": "Union",
+      "target": "H.D. Kumaraswamy"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2078
+      ],
+      "source": "Kalaburagi",
+      "target": "Panegaon"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2077
+      ],
+      "source": "Piduguralla Government Medical College",
+      "target": "Palnadu"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2075
+      ],
+      "source": "Cyberabad",
+      "target": "CSR"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2074
+      ],
+      "source": "Puzhal",
+      "target": "M. Veerapandian"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2073
+      ],
+      "source": "SCCL",
+      "target": "Kishan Reddy"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2073
+      ],
+      "source": "SCCL",
+      "target": "Coal"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2073
+      ],
+      "source": "Kishan Reddy",
+      "target": "Coal"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2072
+      ],
+      "source": "EPF",
+      "target": "ESI"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2071
+      ],
+      "source": "Fox Sagar (Jeedimetla",
+      "target": "Ameenpur Lake"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2071
+      ],
+      "source": "Fox Sagar (Jeedimetla",
+      "target": "Saroornagar Lake"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2071
+      ],
+      "source": "Ameenpur Lake",
+      "target": "Saroornagar Lake"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2070
+      ],
+      "source": "Technopark",
+      "target": "NILA III"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2070
+      ],
+      "source": "Technopark",
+      "target": "COSPAR-1"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2070
+      ],
+      "source": "Technopark",
+      "target": "SAISI"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2070
+      ],
+      "source": "Technopark",
+      "target": "MAYA-V1"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2070
+      ],
+      "source": "MAYA-V1",
+      "target": "NILA III"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2070
+      ],
+      "source": "MAYA-V1",
+      "target": "COSPAR-1"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2070
+      ],
+      "source": "MAYA-V1",
+      "target": "SAISI"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2070
+      ],
+      "source": "NILA III",
+      "target": "COSPAR-1"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2070
+      ],
+      "source": "NILA III",
+      "target": "SAISI"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2070
+      ],
+      "source": "SAISI",
+      "target": "COSPAR-1"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2066
+      ],
+      "source": "Varghese",
+      "target": "Mary"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2063
+      ],
+      "source": "Alampur Montessori School",
+      "target": "Kalyanamma"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "R. Sugathan",
+      "target": "Viyyur"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "R. Sugathan",
+      "target": "The Thiruvananthapuram Corporation"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "R. Sugathan",
+      "target": "Anti-Social Activities (Prevention) Act"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "Viyyur",
+      "target": "The Thiruvananthapuram Corporation"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "Viyyur",
+      "target": "Anti-Social Activities (Prevention) Act"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2061
+      ],
+      "source": "The Thiruvananthapuram Corporation",
+      "target": "Anti-Social Activities (Prevention) Act"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "Mysuru",
+      "target": "Nagaraj"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "Mysuru",
+      "target": "Kannada"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "Mysuru",
+      "target": "Vatal Nagaraj"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2051
+      ],
+      "source": "Mysuru",
+      "target": "SIR"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2051
+      ],
+      "source": "Mysuru",
+      "target": "Voter Facilitation Centre"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2051
+      ],
+      "source": "Mysuru",
+      "target": "Vastrad"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "Kannada",
+      "target": "Nagaraj"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "Kannada",
+      "target": "Vatal Nagaraj"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2059
+      ],
+      "source": "Vatal Nagaraj",
+      "target": "Nagaraj"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2057
+      ],
+      "source": "SIT",
+      "target": "Uttar Pradesh"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2057
+      ],
+      "source": "SIT",
+      "target": "Ram"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2057
+      ],
+      "source": "SIT",
+      "target": "Ram Janmabhoomi Teerth Kshetra Trust"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2057
+      ],
+      "source": "Ram",
+      "target": "Uttar Pradesh"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2057
+      ],
+      "source": "Ram",
+      "target": "Ram Janmabhoomi Teerth Kshetra Trust"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2057
+      ],
+      "source": "Ram Janmabhoomi Teerth Kshetra Trust",
+      "target": "Uttar Pradesh"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Uttar Pradesh",
+      "target": "Lucknow-Kanpur Expressway"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Uttar Pradesh",
+      "target": "the Lucknow-Kanpur National Expressway"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Uttar Pradesh",
+      "target": "Kanpur"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Uttar Pradesh",
+      "target": "Nitin Gadkari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Uttar Pradesh",
+      "target": "Yogi Adityanath"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Uttar Pradesh",
+      "target": "NE-6"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Uttar Pradesh",
+      "target": "Lucknow"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Uttar Pradesh",
+      "target": "Rajnath Singh"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Uttar Pradesh",
+      "target": "Union Road Transport"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2024
+      ],
+      "source": "Uttar Pradesh",
+      "target": "the Samajwadi Party"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2024
+      ],
+      "source": "Uttar Pradesh",
+      "target": "The Samajwadi Party's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2024
+      ],
+      "source": "Uttar Pradesh",
+      "target": "Ayodhya"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2051
+      ],
+      "source": "Voter Facilitation Centre",
+      "target": "SIR"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2051
+      ],
+      "source": "Voter Facilitation Centre",
+      "target": "Vastrad"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2051
+      ],
+      "source": "Vastrad",
+      "target": "SIR"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2025
+      ],
+      "source": "SIR",
+      "target": "Election Commission"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2025
+      ],
+      "source": "SIR",
+      "target": "SY Quraishi"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2048
+      ],
+      "source": "ECA",
+      "target": "DU UG"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2048
+      ],
+      "source": "ECA",
+      "target": "Delhi University"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2048
+      ],
+      "source": "DU UG",
+      "target": "Delhi University"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2047
+      ],
+      "source": "Matthew VanDyke",
+      "target": "Nepal"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2047
+      ],
+      "source": "Matthew VanDyke",
+      "target": "The Uttar Pradesh Police"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2047
+      ],
+      "source": "Nepal",
+      "target": "The Uttar Pradesh Police"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2038
+      ],
+      "source": "Nepal",
+      "target": "Balen Shah's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2038
+      ],
+      "source": "Nepal",
+      "target": "Nepal's Gen Z"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2038
+      ],
+      "source": "Nepal",
+      "target": "EXPLAINED"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2038
+      ],
+      "source": "Nepal",
+      "target": "Balen Shah"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2038
+      ],
+      "source": "Nepal",
+      "target": "Kathmandu"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2046
+      ],
+      "source": "Gauripur Jama Masjid",
+      "target": "Kolkata"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2046
+      ],
+      "source": "Gauripur Jama Masjid",
+      "target": "Explained"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2046
+      ],
+      "source": "Gauripur Jama Masjid",
+      "target": "Netaji Subhas"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2046
+      ],
+      "source": "Explained",
+      "target": "Kolkata"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2046
+      ],
+      "source": "Explained",
+      "target": "Netaji Subhas"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2046
+      ],
+      "source": "Kolkata",
+      "target": "Netaji Subhas"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Lucknow-Kanpur Expressway",
+      "target": "the Lucknow-Kanpur National Expressway"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Lucknow-Kanpur Expressway",
+      "target": "Kanpur"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Lucknow-Kanpur Expressway",
+      "target": "Nitin Gadkari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Lucknow-Kanpur Expressway",
+      "target": "Yogi Adityanath"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Lucknow-Kanpur Expressway",
+      "target": "NE-6"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Lucknow-Kanpur Expressway",
+      "target": "Lucknow"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Lucknow-Kanpur Expressway",
+      "target": "Rajnath Singh"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Lucknow-Kanpur Expressway",
+      "target": "Union Road Transport"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Rajnath Singh",
+      "target": "the Lucknow-Kanpur National Expressway"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Rajnath Singh",
+      "target": "Kanpur"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Rajnath Singh",
+      "target": "Nitin Gadkari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Rajnath Singh",
+      "target": "Yogi Adityanath"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Rajnath Singh",
+      "target": "NE-6"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Rajnath Singh",
+      "target": "Lucknow"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Rajnath Singh",
+      "target": "Union Road Transport"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "the Lucknow-Kanpur National Expressway",
+      "target": "Kanpur"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "the Lucknow-Kanpur National Expressway",
+      "target": "Nitin Gadkari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "the Lucknow-Kanpur National Expressway",
+      "target": "Yogi Adityanath"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "the Lucknow-Kanpur National Expressway",
+      "target": "NE-6"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "the Lucknow-Kanpur National Expressway",
+      "target": "Lucknow"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "the Lucknow-Kanpur National Expressway",
+      "target": "Union Road Transport"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "NE-6",
+      "target": "Kanpur"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "NE-6",
+      "target": "Nitin Gadkari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "NE-6",
+      "target": "Yogi Adityanath"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "NE-6",
+      "target": "Lucknow"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "NE-6",
+      "target": "Union Road Transport"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Kanpur",
+      "target": "Nitin Gadkari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Kanpur",
+      "target": "Yogi Adityanath"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Kanpur",
+      "target": "Lucknow"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Kanpur",
+      "target": "Union Road Transport"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Union Road Transport",
+      "target": "Nitin Gadkari"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Union Road Transport",
+      "target": "Yogi Adityanath"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Union Road Transport",
+      "target": "Lucknow"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Nitin Gadkari",
+      "target": "Yogi Adityanath"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Nitin Gadkari",
+      "target": "Lucknow"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2045
+      ],
+      "source": "Yogi Adityanath",
+      "target": "Lucknow"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Sam Neill",
+      "target": "Chester Campbell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Sam Neill",
+      "target": "dinosaurs,&nbsp;Neill"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Sam Neill",
+      "target": "British"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Sam Neill",
+      "target": "Alan Grant"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Sam Neill",
+      "target": "Peaky Blinders'"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Sam Neill",
+      "target": "Peaky Blinders"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Sam Neill",
+      "target": "Shelby"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Peaky Blinders'",
+      "target": "Chester Campbell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Peaky Blinders'",
+      "target": "dinosaurs,&nbsp;Neill"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Peaky Blinders'",
+      "target": "British"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Peaky Blinders'",
+      "target": "Alan Grant"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Peaky Blinders'",
+      "target": "Peaky Blinders"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Peaky Blinders'",
+      "target": "Shelby"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Alan Grant",
+      "target": "Chester Campbell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Alan Grant",
+      "target": "dinosaurs,&nbsp;Neill"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Alan Grant",
+      "target": "British"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Alan Grant",
+      "target": "Peaky Blinders"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Alan Grant",
+      "target": "Shelby"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "dinosaurs,&nbsp;Neill",
+      "target": "Chester Campbell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "dinosaurs,&nbsp;Neill",
+      "target": "British"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "dinosaurs,&nbsp;Neill",
+      "target": "Peaky Blinders"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "dinosaurs,&nbsp;Neill",
+      "target": "Shelby"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "British",
+      "target": "Chester Campbell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "British",
+      "target": "Peaky Blinders"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "British",
+      "target": "Shelby"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Chester Campbell",
+      "target": "Peaky Blinders"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Chester Campbell",
+      "target": "Shelby"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2044
+      ],
+      "source": "Shelby",
+      "target": "Peaky Blinders"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2042
+      ],
+      "source": "Bihar",
+      "target": "Muzaffarpur"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2042
+      ],
+      "source": "Bihar",
+      "target": "Sakra"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2042
+      ],
+      "source": "Bihar",
+      "target": "Thatia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2042
+      ],
+      "source": "Muzaffarpur",
+      "target": "Sakra"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2042
+      ],
+      "source": "Muzaffarpur",
+      "target": "Thatia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2042
+      ],
+      "source": "Thatia",
+      "target": "Sakra"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2041
+      ],
+      "source": "Ashutosh Tiwari",
+      "target": "Madhya Pradesh"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2041
+      ],
+      "source": "Ashutosh Tiwari",
+      "target": "Bharatiya Janata Party's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2041
+      ],
+      "source": "Ashutosh Tiwari",
+      "target": "Narottam Mishra's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2035
+      ],
+      "source": "Ashutosh Tiwari",
+      "target": "Bharatiya Janata Party"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2035
+      ],
+      "source": "Ashutosh Tiwari",
+      "target": "Madhya Pradesh's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2035
+      ],
+      "source": "Ashutosh Tiwari",
+      "target": "EXCLUSIVE"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2041
+      ],
+      "source": "Bharatiya Janata Party's",
+      "target": "Madhya Pradesh"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2041
+      ],
+      "source": "Bharatiya Janata Party's",
+      "target": "Narottam Mishra's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2041
+      ],
+      "source": "Madhya Pradesh",
+      "target": "Narottam Mishra's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "Yastika",
+      "target": "the Home of Cricket"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "Yastika",
+      "target": "Yastika Bhatia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "Yastika",
+      "target": "Kranti Gaud"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "Yastika",
+      "target": "Sneh Rana"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "Yastika",
+      "target": "Kranti"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "Yastika",
+      "target": "The Women in Blue"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "Kranti",
+      "target": "the Home of Cricket"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "Kranti",
+      "target": "Yastika Bhatia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "Kranti",
+      "target": "Kranti Gaud"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "Kranti",
+      "target": "Sneh Rana"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "Kranti",
+      "target": "The Women in Blue"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "The Women in Blue",
+      "target": "the Home of Cricket"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "The Women in Blue",
+      "target": "Yastika Bhatia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "The Women in Blue",
+      "target": "Kranti Gaud"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "The Women in Blue",
+      "target": "Sneh Rana"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "the Home of Cricket",
+      "target": "Yastika Bhatia"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "the Home of Cricket",
+      "target": "Kranti Gaud"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "the Home of Cricket",
+      "target": "Sneh Rana"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "Yastika Bhatia",
+      "target": "Kranti Gaud"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "Yastika Bhatia",
+      "target": "Sneh Rana"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2040
+      ],
+      "source": "Kranti Gaud",
+      "target": "Sneh Rana"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2039
+      ],
+      "source": "Manmohan Singh",
+      "target": "Quraishi"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2039
+      ],
+      "source": "Manmohan Singh",
+      "target": "ECI"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2039
+      ],
+      "source": "Manmohan Singh",
+      "target": "CEC"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2039
+      ],
+      "source": "Manmohan Singh",
+      "target": "the Election Commission of India"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2039
+      ],
+      "source": "CEC",
+      "target": "Quraishi"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2039
+      ],
+      "source": "CEC",
+      "target": "ECI"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2039
+      ],
+      "source": "CEC",
+      "target": "the Election Commission of India"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2039
+      ],
+      "source": "Quraishi",
+      "target": "ECI"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2039
+      ],
+      "source": "Quraishi",
+      "target": "the Election Commission of India"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2039
+      ],
+      "source": "the Election Commission of India",
+      "target": "ECI"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2038
+      ],
+      "source": "Nepal's Gen Z",
+      "target": "Balen Shah's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2038
+      ],
+      "source": "Nepal's Gen Z",
+      "target": "EXPLAINED"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2038
+      ],
+      "source": "Nepal's Gen Z",
+      "target": "Balen Shah"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2038
+      ],
+      "source": "Nepal's Gen Z",
+      "target": "Kathmandu"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2038
+      ],
+      "source": "Balen Shah",
+      "target": "Balen Shah's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2038
+      ],
+      "source": "Balen Shah",
+      "target": "EXPLAINED"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2038
+      ],
+      "source": "Balen Shah",
+      "target": "Kathmandu"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2038
+      ],
+      "source": "EXPLAINED",
+      "target": "Balen Shah's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2038
+      ],
+      "source": "EXPLAINED",
+      "target": "Kathmandu"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2038
+      ],
+      "source": "Kathmandu",
+      "target": "Balen Shah's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2037
+      ],
+      "source": "Marvel",
+      "target": "Marvel Studios"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2037
+      ],
+      "source": "Marvel",
+      "target": "Doomsday"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2037
+      ],
+      "source": "Marvel",
+      "target": "the Marvel Cinematic Universe"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2037
+      ],
+      "source": "Marvel",
+      "target": "Avengers"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2037
+      ],
+      "source": "Marvel",
+      "target": "the X-Men"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2037
+      ],
+      "source": "Marvel Studios",
+      "target": "Doomsday"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2037
+      ],
+      "source": "Marvel Studios",
+      "target": "the Marvel Cinematic Universe"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2037
+      ],
+      "source": "Marvel Studios",
+      "target": "Avengers"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2037
+      ],
+      "source": "Marvel Studios",
+      "target": "the X-Men"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2037
+      ],
+      "source": "Doomsday",
+      "target": "the Marvel Cinematic Universe"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2037
+      ],
+      "source": "Doomsday",
+      "target": "Avengers"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2037
+      ],
+      "source": "Doomsday",
+      "target": "the X-Men"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2037
+      ],
+      "source": "the Marvel Cinematic Universe",
+      "target": "Avengers"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2037
+      ],
+      "source": "the Marvel Cinematic Universe",
+      "target": "the X-Men"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2037
+      ],
+      "source": "Avengers",
+      "target": "the X-Men"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Playing XI",
+      "target": "Jacob Bethell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Playing XI",
+      "target": "Ben Duckett"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Playing XI",
+      "target": "Royal Challengers"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Playing XI",
+      "target": "Bethell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Playing XI",
+      "target": "Edgbaston"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Playing XI",
+      "target": "Birmingham"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Playing XI",
+      "target": "ODI"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "ODI",
+      "target": "Jacob Bethell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "ODI",
+      "target": "Ben Duckett"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "ODI",
+      "target": "Royal Challengers"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "ODI",
+      "target": "Bethell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "ODI",
+      "target": "Edgbaston"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "ODI",
+      "target": "Birmingham"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Royal Challengers",
+      "target": "Jacob Bethell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Royal Challengers",
+      "target": "Ben Duckett"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Royal Challengers",
+      "target": "Bethell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Royal Challengers",
+      "target": "Edgbaston"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Royal Challengers",
+      "target": "Birmingham"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Jacob Bethell",
+      "target": "Ben Duckett"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Jacob Bethell",
+      "target": "Bethell"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Jacob Bethell",
+      "target": "Edgbaston"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Jacob Bethell",
+      "target": "Birmingham"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Bethell",
+      "target": "Ben Duckett"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Bethell",
+      "target": "Edgbaston"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Bethell",
+      "target": "Birmingham"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Ben Duckett",
+      "target": "Edgbaston"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Ben Duckett",
+      "target": "Birmingham"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2036
+      ],
+      "source": "Edgbaston",
+      "target": "Birmingham"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2035
+      ],
+      "source": "EXCLUSIVE",
+      "target": "Bharatiya Janata Party"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2035
+      ],
+      "source": "EXCLUSIVE",
+      "target": "Madhya Pradesh's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2035
+      ],
+      "source": "Bharatiya Janata Party",
+      "target": "Madhya Pradesh's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2033
+      ],
+      "source": "the United States",
+      "target": "the Middle East"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "Thackrey",
+      "target": "Pradhan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "Thackrey",
+      "target": "Parliament"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "Thackrey",
+      "target": "CJP"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "Thackrey",
+      "target": "Jantar Mantar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "Thackrey",
+      "target": "Sonam Wangchuk"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "Thackrey",
+      "target": "NTA"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "CJP",
+      "target": "Pradhan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "CJP",
+      "target": "Parliament"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "CJP",
+      "target": "Jantar Mantar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "CJP",
+      "target": "Sonam Wangchuk"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "CJP",
+      "target": "NTA"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "Sonam Wangchuk",
+      "target": "Pradhan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "Sonam Wangchuk",
+      "target": "Parliament"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "Sonam Wangchuk",
+      "target": "Jantar Mantar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "Sonam Wangchuk",
+      "target": "NTA"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "Jantar Mantar",
+      "target": "Pradhan"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "Jantar Mantar",
+      "target": "Parliament"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "Jantar Mantar",
+      "target": "NTA"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "Pradhan",
+      "target": "Parliament"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "Pradhan",
+      "target": "NTA"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2032
+      ],
+      "source": "NTA",
+      "target": "Parliament"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2031
+      ],
+      "source": "The Industries and Commerce Department",
+      "target": "Letters of Intent (LoIs"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2031
+      ],
+      "source": "The Industries and Commerce Department",
+      "target": "MoUs"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2031
+      ],
+      "source": "MoUs",
+      "target": "Letters of Intent (LoIs"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2029
+      ],
+      "source": "LG",
+      "target": "Kashmir"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2029
+      ],
+      "source": "LG",
+      "target": "Omar Abdullah"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2029
+      ],
+      "source": "LG",
+      "target": "Jammu"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2029
+      ],
+      "source": "LG",
+      "target": "National Conference"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2029
+      ],
+      "source": "Jammu",
+      "target": "Kashmir"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2029
+      ],
+      "source": "Jammu",
+      "target": "Omar Abdullah"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2029
+      ],
+      "source": "Jammu",
+      "target": "National Conference"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2029
+      ],
+      "source": "Kashmir",
+      "target": "Omar Abdullah"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2029
+      ],
+      "source": "Kashmir",
+      "target": "National Conference"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2029
+      ],
+      "source": "Omar Abdullah",
+      "target": "National Conference"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2027
+      ],
+      "source": "Omar Abdullah",
+      "target": "National Conference (NC"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2027
+      ],
+      "source": "Omar Abdullah",
+      "target": "Srinagar"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2027
+      ],
+      "source": "Omar Abdullah",
+      "target": "J&K CM"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2028
+      ],
+      "source": "Srinagar",
+      "target": "Naqshband Sahib"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2028
+      ],
+      "source": "Srinagar",
+      "target": "DGP"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2027
+      ],
+      "source": "Srinagar",
+      "target": "National Conference (NC"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2027
+      ],
+      "source": "Srinagar",
+      "target": "J&K CM"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2028
+      ],
+      "source": "DGP",
+      "target": "Naqshband Sahib"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2027
+      ],
+      "source": "J&K CM",
+      "target": "National Conference (NC"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2025
+      ],
+      "source": "SY Quraishi",
+      "target": "Election Commission"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2024
+      ],
+      "source": "the Samajwadi Party",
+      "target": "The Samajwadi Party's"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2024
+      ],
+      "source": "the Samajwadi Party",
+      "target": "Ayodhya"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2024
+      ],
+      "source": "The Samajwadi Party's",
+      "target": "Ayodhya"
+    },
+    {
+      "weight": 1,
+      "articles": [
+        2023
+      ],
+      "source": "Bhagwant Mann",
+      "target": "Punjab"
+    }
+  ]
+}
