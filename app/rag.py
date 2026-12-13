@@ -8,23 +8,10 @@ from app.config import get_settings
 logger = logging.getLogger(__name__)
 settings = get_settings()
 
-OLLAMA_URL = f"{settings.OLLAMA_HOST}/api/generate"
-OLLAMA_MODEL = settings.OLLAMA_MODEL
-
-_groq_client = None
-
-def get_groq_client():
-    global _groq_client
-    if _groq_client is None and settings.GROQ_API_KEY:
-        try:
-            from groq import Groq
-            _groq_client = Groq(api_key=settings.GROQ_API_KEY)
-            logger.info("✅ Groq client initialized.")
-        except ImportError:
-            logger.warning("Groq not installed.")
-        except Exception as e:
-            logger.warning(f"Groq init failed: {e}")
-    return _groq_client
+# Get Ollama settings
+host = settings.OLLAMA_HOST.rstrip("/") if settings.OLLAMA_HOST else "http://localhost:11434"
+OLLAMA_URL = f"{host}/api/generate"
+OLLAMA_MODEL = settings.OLLAMA_MODEL or "qwen2.5:7b"
 
 def ask_question(db: Session, question: str, top_k: int = 5) -> dict:
     # 1. Semantic search
@@ -32,7 +19,7 @@ def ask_question(db: Session, question: str, top_k: int = 5) -> dict:
     articles = search_result.get("results", [])
     has_relevant = len(articles) > 0 and articles[0].get("score", 0) > 0.2
 
-    # 2. Context & sources
+    # 2. Context
     context = ""
     sources = []
     if has_relevant:
@@ -46,57 +33,46 @@ def ask_question(db: Session, question: str, top_k: int = 5) -> dict:
     else:
         context = "No relevant news found."
 
-    # 3. System prompt
+    # 3. Prompt
     if has_relevant:
-        system_prompt = "You are a news assistant. Answer based ONLY on provided articles. Cite sources with [1], [2]. If not enough info, say so clearly."
-        user_prompt = f"Articles:\n{context}\nQuestion: {question}\nAnswer:"
+        prompt = f"You are a news assistant. Answer the question based ONLY on the provided articles. Cite sources using [1], [2].\n\nArticles:\n{context}\nQuestion: {question}\nAnswer:"
     else:
-        system_prompt = "You are a helpful AI assistant. Answer using your general knowledge."
-        user_prompt = f"Question: {question}\nAnswer:"
+        prompt = f"You are a helpful AI assistant. Answer the question.\n\nQuestion: {question}\nAnswer:"
 
-    # 4. Try Groq (primary)
+    # 4. Call Ollama
     answer = None
-    client = get_groq_client()
-    if client:
-        try:
-            response = client.chat.completions.create(
-                model=settings.GROQ_MODEL,
-                messages=[
-                    {"role": "system", "content": system_prompt},
-                    {"role": "user", "content": user_prompt}
-                ],
-                temperature=0.3,
-                max_tokens=1000
-            )
-            answer = response.choices[0].message.content.strip()
-            logger.info("✅ Groq response received.")
-        except Exception as e:
-            logger.warning(f"Groq failed: {e}. Falling back to Ollama.")
-
-    # 5. Fallback to Ollama
-    if not answer:
-        try:
-            resp = requests.post(
-                OLLAMA_URL,
-                json={
-                    "model": OLLAMA_MODEL,
-                    "prompt": f"{system_prompt}\n\n{user_prompt}",
-                    "stream": False,
-                    "options": {"temperature": 0.3, "max_tokens": 1000}
-                },
-                timeout=60
-            )
-            if resp.status_code == 200:
-                answer = resp.json().get("response", "").strip()
-                logger.info("✅ Ollama fallback response.")
-            else:
-                answer = f"Ollama error: {resp.status_code}"
-        except Exception as e:
-            logger.error(f"Ollama failed: {e}")
-            answer = "Both Groq and Ollama failed. Please try again."
+    try:
+        logger.info(f"Calling Ollama ({OLLAMA_MODEL})...")
+        resp = requests.post(
+            OLLAMA_URL,
+            json={
+                "model": OLLAMA_MODEL,
+                "prompt": prompt,
+                "stream": False,
+                "options": {"temperature": 0.3, "num_predict": 500} 
+            },
+            timeout=120
+        )
+        
+        if resp.status_code == 200:
+            answer = resp.json().get("response", "").strip()
+            logger.info("✅ Ollama response received.")
+        else:
+            error_msg = f"Ollama Error {resp.status_code}: {resp.text}"
+            logger.error(error_msg)
+            answer = error_msg
+            
+    except requests.exceptions.ConnectionError:
+        error_msg = f"Could not connect to Ollama at {OLLAMA_URL}. Is Ollama running?"
+        logger.error(error_msg)
+        answer = error_msg
+    except Exception as e:
+        error_msg = f"Ollama failed: {str(e)}"
+        logger.error(error_msg)
+        answer = error_msg
 
     if not answer:
-        answer = "I couldn't generate a response. Please try again."
+        answer = "Ollama returned an empty response."
 
     return {
         "answer": answer,

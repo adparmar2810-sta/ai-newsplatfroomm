@@ -30,7 +30,7 @@ class Settings(BaseSettings):
     GITHUB_NEWS_URL: str = ""
 
     # AI / LLM (Ollama)
-    GROQ_API_KEY: str = ""
+    GROQ_API_KEY: str = ""   # ← Your key goes in .env, not here
     GROQ_MODEL: str = "llama-3.3-70b-versatile"
     OLLAMA_MODEL: str = "qwen2.5:7b"
     OLLAMA_HOST: str = "http://localhost:11434"
@@ -60,7 +60,6 @@ class Settings(BaseSettings):
             main = [f.strip() for f in self.RSS_FEEDS.split(",") if f.strip()]
             feeds.extend(main)
         
-        # Add all regional feeds that are not None or empty
         regional = [
             self.GUJARAT_RSS_FEED,
             self.MAHARASHTRA_RSS_FEED,
@@ -77,8 +76,7 @@ class Settings(BaseSettings):
             if feed and feed.strip():
                 feeds.append(feed.strip())
         
-        # Remove duplicates (preserve order)
-        return list(dict.fromkeys(feeds))
+        return list(dict.fromkeys(feeds))  # Remove duplicates, preserve order
 
 @lru_cache()
 def get_settings() -> Settings:

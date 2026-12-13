@@ -1,19 +1,27 @@
 import streamlit as st
 import requests
 import pandas as pd
+import re
+import html as html_lib
 from datetime import datetime
 from dashboard.utils.api_client import get_articles
 
 st.set_page_config(page_title="Trending News", page_icon="📈", layout="wide")
 st.title("📈 Trending News")
-st.caption("Auto-updating trending articles ranked by sentiment impact and recency")
+st.caption("Auto-updating trending articles ranked by recency and impact")
+
+# Helper to clean raw HTML from text/summaries
+def clean_text(text):
+    if text is None: return ""
+    text = re.sub(r"<[^>]+>", " ", str(text)) # Remove HTML tags
+    text = html_lib.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
 
 for key, default in [
     ("trending_articles", []),
     ("last_refresh", None),
     ("auto_refresh", True),
     ("refresh_interval", 30),
-    ("selected_article", None),
 ]:
     if key not in st.session_state:
         st.session_state[key] = default
@@ -74,7 +82,7 @@ if not articles:
 
 def calculate_trending_score(article):
     score = 0
-    sentiment_score = abs(article.get("sentiment_score", 0))
+    sentiment_score = abs(article.get("sentiment_score", 0) or 0)
     score += sentiment_score * 40
 
     try:
@@ -87,14 +95,14 @@ def calculate_trending_score(article):
     except:
         score += 10
 
-    source = article.get("source", "").lower()
+    source = str(article.get("source", "")).lower()
     premium_sources = ["bbc", "reuters", "the hindu", "ndtv", "times of india"]
     if any(s in source for s in premium_sources):
         score += 15
     else:
         score += 5
 
-    summary = article.get("summary", "")
+    summary = str(article.get("summary", ""))
     if len(summary) > 500:
         score += 10
     elif len(summary) > 200:
@@ -107,87 +115,54 @@ for article in articles:
 
 trending = sorted(articles, key=lambda x: x.get("trending_score", 0), reverse=True)
 
+# Top Banner
 if trending:
     top = trending[0]
-    top_summary = top.get('summary', '')
+    top_summary = clean_text(top.get('summary', ''))
     top_summary_display = (top_summary[:200] + '...') if len(top_summary) > 200 else top_summary or 'No summary'
-
-    banner_html = '<div style="background: linear-gradient(135deg, #1e3a5f 0%, #2d5a3d 100%); border-radius: 16px; padding: 24px; margin-bottom: 20px; color: white;">'
-    banner_html += '<div style="font-size: 12px; color: #4CAF50; font-weight: 600; margin-bottom: 8px;">🔥 TOP TRENDING</div>'
-    banner_html += '<h2 style="margin: 0 0 12px 0; font-size: 22px;">'
-    banner_html += '<a href="' + top.get('link', '#') + '" target="_blank" style="color: white; text-decoration: none;">' + top.get('title', 'No Title') + '</a>'
-    banner_html += '</h2>'
-    banner_html += '<p style="margin: 0; color: #ccc; font-size: 14px; line-height: 1.5;">' + top_summary_display + '</p>'
-    banner_html += '<div style="display: flex; gap: 16px; margin-top: 12px; font-size: 12px; color: #aaa;">'
-    banner_html += '<span>📰 ' + top.get('source', 'Unknown') + '</span>'
-    banner_html += '<span>🌍 ' + top.get('region', 'World') + '</span>'
-    banner_html += '<span>⭐ Score: ' + str(top.get('trending_score', 0)) + '</span>'
-    banner_html += '</div></div>'
-
+    
+    banner_html = f'''
+    <div style="background: linear-gradient(135deg, #1e3a5f 0%, #2d5a3d 100%); border-radius: 16px; padding: 24px; margin-bottom: 20px; color: white;">
+        <div style="font-size: 12px; color: #4CAF50; font-weight: 600; margin-bottom: 8px;">🔥 TOP TRENDING</div>
+        <h2 style="margin: 0 0 12px 0; font-size: 22px;">
+            <a href="{top.get('link', '#')}" target="_blank" style="color: white; text-decoration: none;">{clean_text(top.get('title', 'No Title'))}</a>
+        </h2>
+        <p style="margin: 0; color: #ccc; font-size: 14px; line-height: 1.5;">{top_summary_display}</p>
+        <div style="display: flex; gap: 16px; margin-top: 12px; font-size: 12px; color: #aaa;">
+            <span>📰 {clean_text(top.get('source', 'Unknown'))}</span>
+            <span>🌍 {clean_text(top.get('region', 'World'))}</span>
+            <span>⭐ Score: {top.get('trending_score', 0)}</span>
+        </div>
+    </div>
+    '''
     st.markdown(banner_html, unsafe_allow_html=True)
 
 st.divider()
+st.subheader("📊 Top Trending Articles")
 
-st.subheader("📊 Trending Articles")
+# Displaying the list (No tabs, No buttons)
+for idx, article in enumerate(trending[:20]):
+    with st.container(border=True):
+        cols = st.columns([5, 1])
+        
+        with cols[0]:
+            # Clean title and make it a clickable link
+            title = clean_text(article.get('title', 'No Title'))
+            link = article.get('link', '#')
+            st.markdown(f"**#{idx + 1}** [{title}]({link})")
+            
+            source = clean_text(article.get('source', 'Unknown'))
+            region = clean_text(article.get('region', 'World'))
+            st.caption(f"📎 {source} | 🌍 {region}")
+            
+            summary = clean_text(article.get("summary", ""))
+            st.write((summary[:200] + "...") if len(summary) > 200 else summary or "No summary")
+            
+        with cols[1]:
+            # Only show the trending score, no sentiment
+            st.metric("Trend Score", article.get("trending_score", 0))
 
-tab1, tab2, tab3 = st.tabs(["🔥 All Trending", "😊 Positive", "😟 Negative"])
-
-def display_trending(article_list, filter_type):
-    if not article_list:
-        st.info("No " + filter_type.lower() + " trending articles found.")
-        return
-
-    for idx, article in enumerate(article_list):
-        with st.container(border=True):
-            cols = st.columns([5, 1, 1, 1])
-
-            with cols[0]:
-                st.markdown("**#" + str(idx + 1) + "** " + article.get('title', 'No Title'))
-                st.caption("📎 " + article.get('source', 'Unknown') + " | 🌍 " + article.get('region', 'World'))
-                summary = article.get("summary", "")
-                st.write((summary[:180] + "...") if len(summary) > 180 else summary or "No summary")
-
-            with cols[1]:
-                sentiment = article.get("sentiment", "Neutral")
-                score = article.get("sentiment_score", 0)
-                if sentiment == "Positive":
-                    st.success("😊 " + sentiment + "\n" + str(round(score, 2)))
-                elif sentiment == "Negative":
-                    st.error("😟 " + sentiment + "\n" + str(round(score, 2)))
-                else:
-                    st.info("⚪ " + sentiment + "\n" + str(round(score, 2)))
-
-            with cols[2]:
-                st.metric("Score", article.get("trending_score", 0))
-
-            with cols[3]:
-                if st.button("🎬 Preview", key="preview_" + str(article.get('id', idx))):
-                    st.info("🎬 Video preview coming soon...")
-
-                if st.button("✅ Approve", key="approve_" + str(article.get('id', idx))):
-                    with st.spinner("Generating video..."):
-                        try:
-                            resp = requests.post("http://127.0.0.1:8000/generate-video/" + str(article.get('id', idx)), timeout=60)
-                            if resp.status_code == 200:
-                                result = resp.json()
-                                youtube_url = result.get('upload_results', {}).get('youtube', 'N/A')
-                                st.success("✅ Uploaded! [YouTube](" + youtube_url + ")")
-                            else:
-                                st.error("❌ Failed: " + str(resp.status_code))
-                        except Exception as e:
-                            st.error("❌ Error: " + str(e))
-
-with tab1:
-    display_trending(trending[:20], "All")
-
-with tab2:
-    positive = [a for a in trending if a.get("sentiment") == "Positive"]
-    display_trending(positive[:20], "Positive")
-
-with tab3:
-    negative = [a for a in trending if a.get("sentiment") == "Negative"]
-    display_trending(negative[:20], "Negative")
-
+# Analytics Section
 st.divider()
 st.subheader("📈 Trending Analytics")
 
@@ -197,18 +172,13 @@ if articles:
     col1, col2 = st.columns(2)
 
     with col1:
-        st.markdown("**Sentiment Distribution**")
-        if "sentiment" in df.columns:
-            sentiment_counts = df["sentiment"].value_counts()
-            st.bar_chart(sentiment_counts)
-
-    with col2:
         st.markdown("**Articles by Region**")
         if "region" in df.columns:
-            region_counts = df["region"].value_counts().head(10)
+            region_counts = df["region"].fillna("World").value_counts().head(10)
             st.bar_chart(region_counts)
 
-    st.markdown("**Top Sources**")
-    if "source" in df.columns:
-        source_counts = df["source"].value_counts().head(10)
-        st.bar_chart(source_counts)
+    with col2:
+        st.markdown("**Top Sources**")
+        if "source" in df.columns:
+            source_counts = df["source"].fillna("Unknown").value_counts().head(10)
+            st.bar_chart(source_counts)

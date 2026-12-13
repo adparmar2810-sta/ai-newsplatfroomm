@@ -1,29 +1,18 @@
 import streamlit as st
+
 from dashboard.utils.api_client import ask
 
 st.set_page_config(page_title="Ask AI", page_icon="🤖", layout="wide")
 
-st.markdown("""
-<style>
-.chat-container { max-width: 900px; margin: 0 auto; }
-.user-msg { background: #1e3a5f; border-radius: 16px 16px 4px 16px; padding: 12px 16px; margin: 8px 0 8px auto; max-width: 80%; color: #e0e0e0; }
-.ai-msg { background: #2d2d2d; border-radius: 16px 16px 16px 4px; padding: 12px 16px; margin: 8px auto 8px 0; max-width: 80%; color: #e0e0e0; border-left: 3px solid #4CAF50; }
-.typing-dot { display: inline-block; width: 6px; height: 6px; background: #4CAF50; border-radius: 50%; animation: typing 1.4s infinite; margin: 0 2px; }
-.typing-dot:nth-child(2) { animation-delay: 0.2s; }
-.typing-dot:nth-child(3) { animation-delay: 0.4s; }
-@keyframes typing { 0%, 60%, 100% { transform: translateY(0); } 30% { transform: translateY(-8px); } }
-</style>
-""", unsafe_allow_html=True)
-
 st.title("🤖 Ask AI – Smart News Assistant")
 st.caption("Ask questions about news articles. The AI searches the database and gives accurate answers with sources.")
 
-for key, default in [
-    ("messages", []),
-]:
-    if key not in st.session_state:
-        st.session_state[key] = default
+if "messages" not in st.session_state:
+    st.session_state.messages = []
 
+# ------------------------------------------------------------------
+# Sidebar
+# ------------------------------------------------------------------
 with st.sidebar:
     st.header("💬 Chat Controls")
 
@@ -46,74 +35,81 @@ with st.sidebar:
         st.session_state.messages = []
         st.rerun()
 
-st.markdown('<div class="chat-container">', unsafe_allow_html=True)
 
+# ------------------------------------------------------------------
+# Helpers
+# ------------------------------------------------------------------
+def render_sources(sources):
+    if not sources:
+        return
+    st.markdown("**📚 Sources:**")
+    for s in sources[:3]:
+        if not isinstance(s, dict):
+            continue
+        title = str(s.get("title", "Untitled")).replace("[", "(").replace("]", ")")
+        src = s.get("source", "Unknown")
+        link = str(s.get("link", "") or "")
+        if link.startswith(("http://", "https://")):
+            st.markdown("• [" + title + "](" + link + ") (" + str(src) + ")")
+        else:
+            st.markdown("• " + title + " (" + str(src) + ")")
+
+
+def parse_answer(data):
+    """Backend ka response dict ho ya plain string – dono chalega."""
+    if isinstance(data, str):
+        return data, []
+    if isinstance(data, dict):
+        answer = data.get("answer") or data.get("response") or data.get("result")
+        sources = data.get("sources") or []
+        if not answer:
+            answer = "I could not find a relevant answer. Try rephrasing your question."
+        return str(answer), sources
+    return "I could not find a relevant answer. Try rephrasing your question.", []
+
+
+# ------------------------------------------------------------------
+# Chat history
+# ------------------------------------------------------------------
 for msg in st.session_state.messages:
-    if msg["role"] == "user":
-        st.markdown('<div class="user-msg">' + msg["content"] + '</div>', unsafe_allow_html=True)
-    else:
-        sources_html = ""
-        if msg.get("sources"):
-            sources_html = '<div style="margin-top: 10px; padding-top: 8px; border-top: 1px solid #444;">'
-            sources_html += '<span style="font-size: 11px; color: #888;">📚 Sources:</span>'
-            for s in msg["sources"][:3]:
-                title = s.get('title', 'Untitled')
-                source = s.get('source', 'Unknown')
-                link = s.get('link', '#')
-                sources_html += '<div style="font-size: 12px; color: #4CAF50; margin-top: 2px;">• <a href="' + link + '" target="_blank" style="color: #4CAF50;">' + title + '</a> (' + source + ')</div>'
-            sources_html += '</div>'
+    with st.chat_message(msg["role"]):
+        if msg.get("error"):
+            st.error(msg["content"])
+        else:
+            st.markdown(msg["content"])
+            if msg["role"] == "assistant":
+                render_sources(msg.get("sources"))
 
-        st.markdown('<div class="ai-msg">' + msg["content"] + sources_html + '</div>', unsafe_allow_html=True)
-
-st.markdown('</div>', unsafe_allow_html=True)
-
+# ------------------------------------------------------------------
+# New question
+# ------------------------------------------------------------------
 if prompt := st.chat_input("Ask me anything about the news..."):
+    # History = last 4 valid messages BEFORE this prompt
+    history = [
+        {"role": m["role"], "content": m["content"]}
+        for m in st.session_state.messages[-4:]
+        if not m.get("error")
+    ]
+
     st.session_state.messages.append({"role": "user", "content": prompt})
+    with st.chat_message("user"):
+        st.markdown(prompt)
 
-    st.markdown('<div class="user-msg">' + prompt + '</div>', unsafe_allow_html=True)
+    with st.chat_message("assistant"):
+        try:
+            with st.spinner("Thinking..."):
+                data = ask(prompt, history=history if history else None)
+            answer, sources = parse_answer(data)
 
-    typing_placeholder = st.empty()
-    typing_html = """
-    <div class="ai-msg" style="display: flex; align-items: center; gap: 4px;">
-        <span class="typing-dot"></span><span class="typing-dot"></span><span class="typing-dot"></span>
-        <span style="color: #888; font-size: 13px; margin-left: 8px;">Thinking...</span>
-    </div>
-    """
-    typing_placeholder.markdown(typing_html, unsafe_allow_html=True)
+            st.markdown(answer)
+            render_sources(sources)
 
-    try:
-        # Build history from last 4 messages for context
-        history = []
-        for msg in st.session_state.messages[-5:-1]:
-            history.append({"role": msg["role"], "content": msg["content"]})
-
-        data = ask(prompt, history=history if history else None)
-        answer = data.get("answer", "I could not find a relevant answer. Try rephrasing your question.")
-        sources = data.get("sources", [])
-
-        typing_placeholder.empty()
-
-        sources_html = ""
-        if sources:
-            sources_html = '<div style="margin-top: 10px; padding-top: 8px; border-top: 1px solid #444;">'
-            sources_html += '<span style="font-size: 11px; color: #888;">📚 Sources:</span>'
-            for s in sources[:3]:
-                title = s.get('title', 'Untitled')
-                src = s.get('source', 'Unknown')
-                link = s.get('link', '#')
-                sources_html += '<div style="font-size: 12px; color: #4CAF50; margin-top: 2px;">• <a href="' + link + '" target="_blank" style="color: #4CAF50;">' + title + '</a> (' + src + ')</div>'
-            sources_html += '</div>'
-
-        st.markdown('<div class="ai-msg">' + answer + sources_html + '</div>', unsafe_allow_html=True)
-
-        st.session_state.messages.append({
-            "role": "assistant",
-            "content": answer,
-            "sources": sources,
-        })
-
-    except Exception as e:
-        typing_placeholder.empty()
-        error_msg = "❌ Sorry, I encountered an error: " + str(e)
-        st.markdown('<div class="ai-msg" style="border-left-color: #F44336;">' + error_msg + '</div>', unsafe_allow_html=True)
-        st.session_state.messages.append({"role": "assistant", "content": error_msg})
+            st.session_state.messages.append(
+                {"role": "assistant", "content": answer, "sources": sources}
+            )
+        except Exception as e:
+            error_msg = "❌ Sorry, I encountered an error: " + str(e)
+            st.error(error_msg)
+            st.session_state.messages.append(
+                {"role": "assistant", "content": error_msg, "error": True}
+            )

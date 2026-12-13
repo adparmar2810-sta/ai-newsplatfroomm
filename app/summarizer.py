@@ -1,18 +1,19 @@
 # app/summarizer.py
 
 from app.config import get_settings
-from groq import Groq
+import requests
 
 settings = get_settings()
-client = Groq(api_key=settings.GROQ_API_KEY)
 
 def summarize(text: str, target_lang: str = "English") -> dict:
     """
-    Summarize text in the specified language.
-    target_lang: 'English', 'Hindi', 'Gujarati', 'Tamil', 'Telugu', 'Marathi', 'Bengali', etc.
+    Summarize text in the specified language using local Ollama.
     """
+    if not text:
+        text = ""
+        
     # Truncate to avoid token limits
-    text = text[:2000] if text else ""
+    text = text[:2000]
     
     prompt = f"""
     Summarize the following news article in 2-3 crisp sentences.
@@ -23,23 +24,39 @@ def summarize(text: str, target_lang: str = "English") -> dict:
     Summary ({target_lang}):
     """
     
+    host = settings.OLLAMA_HOST.rstrip("/") if settings.OLLAMA_HOST else "http://localhost:11434"
+    url = f"{host}/api/generate"
+    
     try:
-        response = client.chat.completions.create(
-            model=settings.GROQ_MODEL,
-            messages=[{"role": "user", "content": prompt}],
-            temperature=0.5,
-            max_tokens=200
+        resp = requests.post(
+            url,
+            json={
+                "model": settings.OLLAMA_MODEL or "qwen2.5:7b",
+                "prompt": prompt,
+                "stream": False,
+                "options": {"temperature": 0.5, "num_predict": 200}
+            },
+            timeout=60
         )
-        summary_text = response.choices[0].message.content.strip()
-        return {
-            "summary": summary_text,
-            "provider": "Groq",
-            "language": target_lang
-        }
+        
+        if resp.status_code == 200:
+            summary_text = resp.json().get("response", "").strip()
+            return {
+                "summary": summary_text,
+                "provider": "Ollama",
+                "language": target_lang
+            }
+        else:
+            return {
+                "summary": text[:200] + "...",
+                "provider": f"Fallback (HTTP {resp.status_code})",
+                "language": target_lang
+            }
+            
     except Exception as e:
         print(f"Summarization error: {e}")
         return {
-            "summary": text[:200] + "...",  # Fallback: truncate
-            "provider": "Fallback",
+            "summary": text[:200] + "...",
+            "provider": "Fallback (Connection Error)",
             "language": target_lang
         }
