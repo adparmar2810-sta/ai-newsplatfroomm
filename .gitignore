@@ -36,3 +36,5 @@ env/
 .venv/
 venv/
 venv/
+
+data/
